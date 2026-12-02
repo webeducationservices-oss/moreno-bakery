@@ -15,6 +15,24 @@ export const metadata = {
 
 const STORIES = [
   {
+    slug: "marry-me-tampa-bay-ybor-city-centro-asturiano-wedding",
+    title: "Featured on Marry Me Tampa Bay: An Ybor City Wedding at Centro Asturiano",
+    excerpt:
+      "Moreno Bakery made every dessert for Edyney and Brett's olive green and burgundy wedding at Centro Asturiano de Tampa.",
+    image: "/images/story/centro-asturiano-wedding-cake-wide.webp",
+    imageAlt: "Vintage piped wedding cake with cherries by Moreno Bakery",
+    tag: "Featured",
+  },
+  {
+    slug: "marry-me-tampa-bay-tampa-garden-club-wedding",
+    title: "Featured on Marry Me Tampa Bay: A Dusty Blue Wedding at the Tampa Garden Club",
+    excerpt:
+      "Moreno Bakery made the four-tier dusty blue wedding cake for Alex and Riley's Valentine's Day wedding at the Tampa Garden Club.",
+    image: "/images/story/tampa-garden-club-wedding-cake-wide.webp",
+    imageAlt: "White and dusty blue tiered wedding cake by Moreno Bakery",
+    tag: "Featured",
+  },
+  {
     slug: "marry-me-tampa-bay-black-and-white-wedding",
     title: "Featured on Marry Me Tampa Bay: A Timeless Black and White Wedding",
     excerpt:
