@@ -131,6 +131,7 @@ export default function WeddingCakesPage() {
           </p>
           <ul style={{ listStyle: "none", padding: 0, maxWidth: 480, margin: "var(--space-lg) auto 0", display: "grid", gap: "var(--space-sm)" }}>
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Round Wedding Cakes</span><strong>Start at $5.75/serving</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Square Wedding Cakes</span><strong>Start at $7/serving</strong></li>
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Round Fondant Wedding Cakes</span><strong>Start at $8.50/serving</strong></li>
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Square Fondant Wedding Cakes</span><strong>Start at $10.25/serving</strong></li>
           </ul>
