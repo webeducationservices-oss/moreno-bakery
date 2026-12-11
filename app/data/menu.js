@@ -162,7 +162,7 @@ export const BAKERY_CATEGORIES = [
       { name: "Chocolate Chip Cheesecake", price: "Personal $5.00 / 8\" $40", description: "Creamy cheesecake loaded with chocolate chips.", image: "/images/food/moreno-bakery-chocolate-chip-cheesecake.jpg" },
       { name: "Guava Swirl Cheesecake", price: "Personal $5.00 / 8\" $40", description: "Creamy cheesecake with a beautiful guava swirl.", image: "/images/food/moreno-bakery-guava-swirl-cheesecake.jpg" },
       { name: "Cherry-Topped Cheesecake", price: "Personal $5.00 / 8\" $40", description: "Classic cheesecake topped with glazed cherries.", image: "/images/food/moreno-bakery-cherry-topped-cheesecake.jpg" },
-      { name: "Strawberry-Topped Cheesecake", price: "Personal $6.00 / 8\" $40", description: "Rich cheesecake piled with fresh strawberries.", image: "/images/food/moreno-bakery-strawberry-topped-cheesecake.jpg" },
+      { name: "Strawberry-Topped Cheesecake", price: "Personal $6.00 / 8\" $45", description: "Rich cheesecake piled with fresh strawberries.", image: "/images/food/moreno-bakery-strawberry-topped-cheesecake.jpg" },
       { name: "Tres Leches", price: "By slice", description: "Traditional Cuban tres leches soaked in three milks.", image: "/images/food/moreno-bakery-tres-leches-prev-zgokh4.jpg" },
       { name: "Strawberry Shortcake", description: "Fresh layers of sponge cake, cream, and strawberries.", image: "/images/food/moreno-bakery-strawberry-shortcake.jpg" },
       { name: "Heart Shaped Chocolate Mousse Cake", description: "Romantic heart-shaped cake with chocolate mousse filling.", image: "/images/food/moreno-bakery-heart-shaped-chocolate-mousse.jpg" },
