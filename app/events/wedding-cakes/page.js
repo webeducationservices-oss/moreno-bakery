@@ -175,7 +175,7 @@ export default function WeddingCakesPage() {
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Round Fondant Wedding Cakes</span><strong>Start at $8.50/serving</strong></li>
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Square Fondant Wedding Cakes</span><strong>Start at $10.25/serving</strong></li>
           </ul>
-          <h3 className="text-center" style={{ marginTop: "var(--space-xl)" }}>Optional Add-Ons (additional cost)</h3>
+          <h3 className="text-center" style={{ marginTop: "var(--space-xl)" }}>Optional Add-Ons (additional cost):<div>&nbsp;*<span style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-base)", WebkitTextSizeAdjust: "100%" }}>For info about all other possible add-ons contact us <a href="tel:8136890320" style={{ color: "inherit", textDecoration: "underline" }}>(813)689-0320</a>*</span></div></h3>
           <ul style={{ listStyle: "none", padding: 0, maxWidth: 480, margin: "var(--space-md) auto 0", display: "grid", gap: "var(--space-sm)" }}>
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Edible Image</span><strong>$10 per image</strong></li>
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Quilt or Paint</span><strong>$25 &amp; up per tier</strong></li>
@@ -184,7 +184,7 @@ export default function WeddingCakesPage() {
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Dress Bow</span><strong>$10</strong></li>
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Present Bow</span><strong>$20</strong></li>
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Confetti Cake</span><strong>$5/layer</strong></li>
-            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Colored Cake</span><strong>$5/layer</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}>1/2&quot; Thick Boards&nbsp;<div><b>$5 &amp; up</b></div></li>
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Small Fondant Letter</span><strong>$3/ea</strong></li>
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Large Fondant Letter</span><strong>$5/ea</strong></li>
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Large Fondant Number</span><strong>$5/ea</strong></li>
@@ -193,7 +193,7 @@ export default function WeddingCakesPage() {
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Fondant Legos</span><strong>$3/each</strong></li>
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Mickey Ears</span><strong>$10</strong></li>
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Grad Cap &amp; Diploma</span><strong>$10</strong></li>
-            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>1/2&quot; Thick Boards</span><strong>$5 &amp; up</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span><b><u>*Some of these add ons can also be used for our regular custom cakes*</u></b></span></li>
           </ul>
         </div>
       </section>
