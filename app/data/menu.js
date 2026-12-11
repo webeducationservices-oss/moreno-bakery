@@ -342,7 +342,7 @@ export const BREAKFAST_CATEGORIES = [
       { name: "Stuffed Potatoes", price: "$4.00", description: "Potato croquettes stuffed with savory seasoned filling.", image: "/images/food/moreno-bakery-stuffed-potatoes.jpg" },
       { name: "Cinnamon Roll", price: "$3.00", description: "Soft, swirled dough with cinnamon sugar and sweet glaze.", image: "/images/food/moreno-bakery-cinnamon-roll.jpg" },
       { name: "Danish", price: "$3.00", description: "Blueberry, Cheese, Cherry, or Guava & Cheese.", image: "/images/food/moreno-bakery-breakfast-danish.jpg" },
-      { name: "Turnovers", price: "$2.65–$2.90", description: "Apple, Cherry, Guava, Quesitos, or Guava & Cheese.", image: "/images/food/moreno-bakery-breakfast-turnovers.jpg" },
+      { name: "Turnovers", price: "$2.65–$3.50", description: "Apple, Cherry, Guava, Quesitos, or Guava & Cheese.", image: "/images/food/moreno-bakery-breakfast-turnovers.jpg" },
       { name: "Sticky Buns", price: "$3.50", description: "Warm caramel-topped buns with pecans and cinnamon.", image: "/images/food/moreno-bakery-sticky-buns.jpg" },
       { name: "Crumb Cake", price: "$3.30", description: "Buttery cake topped with a generous layer of crumb topping. Flavors: chocolate, blueberry, glazed, and powdered sugar.", image: "/images/food/moreno-bakery-russian-coffee-cake.jpg" },
     ],
