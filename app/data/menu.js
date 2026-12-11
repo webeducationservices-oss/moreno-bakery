@@ -305,6 +305,9 @@ export const BAKERY_CATEGORIES = [
       { name: "Pan de Bono", price: "$3.00", description: "Colombian cheese roll made with yuca starch and queso fresco.", tag: "Gluten Free", image: "/images/food/moreno-bakery-pan-de-bono.jpg" },
     ],
   },
+];
+
+export const BREAKFAST_CATEGORIES = [
   {
     id: "breakfast",
     name: "Breakfast",
