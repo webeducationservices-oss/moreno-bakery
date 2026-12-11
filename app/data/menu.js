@@ -168,7 +168,7 @@ export const BAKERY_CATEGORIES = [
       { name: "Heart Shaped Chocolate Mousse Cake", description: "Romantic heart-shaped cake with chocolate mousse filling.", image: "/images/food/moreno-bakery-heart-shaped-chocolate-mousse.jpg" },
       { name: "Heart Shaped Dulce de Leche Cake", description: "Heart-shaped cake with rich dulce de leche filling.", image: "/images/food/moreno-bakery-heart-shaped-dulce-de-leche-cake.jpg" },
       { name: "Heart Shaped Red Velvet Cake", description: "Heart-shaped red velvet with cream cheese frosting.", image: "/images/food/moreno-bakery-heart-shaped-red-velvet-cake.jpg" },
-      { name: "Heart Shaped Vanilla Cake", description: "Classic heart-shaped vanilla cake.", image: "/images/food/moreno-bakery-heart-shaped-vanilla-cake.jpg" },
+      { name: "Heart Shaped Vanilla Cake", description: "Classic heart-shaped vanilla cake.", image: "/images/food/moreno-bakery-heart-shaped-vanilla-cake-prev-iq63nj.jpg" },
       { name: "Heart Shaped Cookies & Cream Cake", price: "$35.00", description: "Heart-shaped chocolate cake filled and covered with Oreo buttercream.", image: "/images/food/moreno-bakery-heart-shaped-vanilla-cake.jpg" },
       { name: "Heart Shaped Marble Cake", price: "$35.00", description: "Chocolate and vanilla cake marbled together in a heart shape.", image: "/images/food/moreno-bakery-heart-shaped-vanilla-cake.jpg" },
       { name: "8\" French Vanilla Cake", price: "$45.00", description: "Vanilla cake filled with vanilla buttercream and iced with vanilla buttercream.", image: "/images/food/moreno-bakery-8in-round-cake.jpg" },
