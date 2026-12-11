@@ -685,6 +685,7 @@ function CakeOrderForm({ onSubmit, sending, onStepChange }) {
 
           <div className="form-group">
             <label className="form-label">Cake Size</label>
+            <p style={{ fontSize: "0.85rem", color: "#6a6560", marginBottom: "var(--space-sm)" }}>Prices shown are starting prices. Non-standard sizes require 2 days&apos; notice.</p>
             <div className={styles.cakeStyleGrid}>
               {CAKE_SIZES.map((size) => (
                 <button type="button" key={size.label} className={`${styles.cakeStyleBtn} ${data.cakeSize === size.label ? styles.cakeStyleBtnActive : ""}`} onClick={() => update("cakeSize", size.label)}>
