@@ -215,7 +215,7 @@ export const BAKERY_CATEGORIES = [
     image: "/images/food/moreno-bakery-chocolate-chunk-cookie.jpg",
     items: [
       { name: "Chocolate Chunk Cookie", price: "$3.00", description: "Loaded with rich chocolate chunks, crispy edges and a chewy center.", image: "/images/food/moreno-bakery-chocolate-chunk-cookie.jpg" },
-      { name: "Black & White Cookie", price: "$3.30", description: "Classic New York-style cookie with half vanilla and half chocolate icing.", image: "/images/food/moreno-bakery-black-and-white-cookie.jpg" },
+      { name: "Black & White Cookie", price: "$3.50", description: "Classic New York-style cookie with half vanilla and half chocolate icing.", image: "/images/food/moreno-bakery-black-and-white-cookie.jpg" },
       { name: "Peanut Butter Cookies", price: "$3.00", description: "Rich, buttery peanut butter cookie with a soft crumb.", image: "/images/food/moreno-bakery-peanut-butter-cookies.jpg" },
       { name: "Oatmeal Raisin Walnut Cookies", price: "$3.00", description: "Hearty oats with plump raisins and toasted walnuts.", image: "/images/food/moreno-bakery-oatmeal-raisin-walnut-cookies.jpg" },
       { name: "Gingerbread Cookie", price: "Small $2.00 / Large $3.00", description: "Spiced gingerbread with warm cinnamon and molasses flavor.", image: "/images/food/moreno-bakery-gingerbread-cookie.jpg" },
