@@ -426,29 +426,6 @@ function WeddingCakeForm({ onSubmit, sending, onStepChange }) {
           </div>
 
           <div className="form-group">
-            <label className="form-label">Optional Add-Ons (additional cost)</label>
-            <ul style={{ listStyle: "none", padding: 0, margin: 0, fontSize: "0.9rem", color: "#6a6560", lineHeight: 1.8 }}>
-              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Edible Image</span><strong>$10 per image</strong></li>
-              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Quilt or Paint</span><strong>$25 &amp; up per tier</strong></li>
-              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Pearls</span><strong>$5 per tier</strong></li>
-              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Ribbon or Bling</span><strong>$5 per tier</strong></li>
-              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Dress Bow</span><strong>$10</strong></li>
-              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Present Bow</span><strong>$20</strong></li>
-              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Confetti Cake</span><strong>$5/layer</strong></li>
-              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Colored Cake</span><strong>$5/layer</strong></li>
-              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Small Fondant Letter</span><strong>$3/ea</strong></li>
-              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Large Fondant Letter</span><strong>$5/ea</strong></li>
-              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Large Fondant Number</span><strong>$5/ea</strong></li>
-              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>3–4&quot; Fondant Animal</span><strong>$60 &amp; up</strong></li>
-              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>5–6&quot; Fondant Animal</span><strong>$80 &amp; up</strong></li>
-              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Fondant Legos</span><strong>$3/each</strong></li>
-              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Mickey Ears</span><strong>$10</strong></li>
-              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Grad Cap &amp; Diploma</span><strong>$10</strong></li>
-              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>1/2&quot; Thick Boards</span><strong>$5 &amp; up</strong></li>
-            </ul>
-          </div>
-
-          <div className="form-group">
             <label className="form-label">What kind of cake are you interested in?</label>
             <div className={styles.cakeStyleGrid}>
               {CAKE_STYLES.map((style) => (
