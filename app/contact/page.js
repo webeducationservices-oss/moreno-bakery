@@ -416,6 +416,16 @@ function WeddingCakeForm({ onSubmit, sending, onStepChange }) {
           <h3 className={styles.stepTitle}>Now for the fun part — your cake!</h3>
 
           <div className="form-group">
+            <label className="form-label">Wedding Cake Starting Prices</label>
+            <ul style={{ listStyle: "none", padding: 0, margin: 0, fontSize: "0.9rem", color: "#6a6560", lineHeight: 1.8 }}>
+              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Round Wedding Cakes</span><strong>Start at $5.75/serving</strong></li>
+              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Square Wedding Cakes</span><strong>Start at $7/serving</strong></li>
+              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Round Fondant Wedding Cakes</span><strong>Start at $8.50/serving</strong></li>
+              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Square Fondant Wedding Cakes</span><strong>Start at $10.25/serving</strong></li>
+            </ul>
+          </div>
+
+          <div className="form-group">
             <label className="form-label">What kind of cake are you interested in?</label>
             <div className={styles.cakeStyleGrid}>
               {CAKE_STYLES.map((style) => (
