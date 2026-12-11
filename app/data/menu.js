@@ -220,7 +220,7 @@ export const BAKERY_CATEGORIES = [
       { name: "Chocolate Chip Sandwich Cookie", price: "$1.75", description: "Two chocolate chip cookies sandwiched with buttercream filling.", image: "/images/food/moreno-bakery-chocolate-chip-sandwich-cookies.jpg" },
       { name: "Brownie Whoopie Pies", price: "$6.00", description: "Two fudgy brownie rounds with a creamy filling.", image: "/images/food/moreno-bakery-brownie-whoopie-pie.jpg" },
       { name: "Pumpkin Whoopie Pies", price: "$5.00", description: "Spiced pumpkin cake rounds with cream cheese filling.", tag: "Seasonal", image: "/images/food/moreno-bakery-pumpkin-whoopie-pie.jpg" },
-      { name: "Chocolate Chip Cookie Cake (12\")", price: "$45.00", description: "Giant cookie cake — great for parties and celebrations.", image: "/images/food/moreno-bakery-cookie-cake.jpg" },
+      { name: "Chocolate Chip Cookie Cake (12\")", price: "$45.00", description: "Special order only. Giant cookie cake — great for parties and celebrations.", image: "/images/food/moreno-bakery-cookie-cake.jpg" },
     ],
   },
   {
