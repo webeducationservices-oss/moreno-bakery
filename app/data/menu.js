@@ -287,7 +287,7 @@ export const BAKERY_CATEGORIES = [
     description: "Creamy Cuban-style flan and traditional bread pudding, baked in-house.",
     image: "/images/food/moreno-bakery-flan-de-queso.jpg",
     items: [
-      { name: "Bread Pudding (Cuban Style)", price: "Mini $3.00 / 6.5\" Whole $10", description: "Traditional Cuban-style bread pudding baked in-house.", image: "/images/food/moreno-bakery-bread-pudding-cuban-style.jpg" },
+      { name: "Bread Pudding (Cuban Style)", price: "Mini $3.50 / 6.5\" Whole $10", description: "Traditional Cuban-style bread pudding baked in-house.", image: "/images/food/moreno-bakery-bread-pudding-cuban-style.jpg" },
       { name: "Flan de Queso", price: "Mini $3.00 / 6.5\" Whole $9", description: "Creamy Cuban cheese flan — silky smooth with caramel.", image: "/images/food/moreno-bakery-flan-de-queso.jpg" },
     ],
   },
