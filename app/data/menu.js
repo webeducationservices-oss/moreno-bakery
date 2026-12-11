@@ -359,11 +359,11 @@ export const FOOD_CATEGORIES = [
       {
         name: "Classic Sandwiches",
         items: [
-          { name: "Cuban Sandwich", size: '9"', price: "$10.50", description: "House-made pork, ham, salami, Swiss cheese, sliced dill pickles, and Moreno mayonnaise.", priceNote: '12" double meat +$5', image: "/images/food/moreno-bakery-cuban-sandwich.jpg" },
-          { name: "Media Noche", size: '8"', price: "$10.50", description: "Same ingredients as the Cuban Sandwich, but on a sweet egg bread.", image: "/images/food/moreno-bakery-media-noche-8in.jpg" },
-          { name: "Pork Sandwich", size: '9"', price: "$11.00", description: "House-made pork, Swiss cheese, Moreno mayonnaise and mojo on authentic Tampa Cuban bread.", priceNote: '12" double meat +$5', image: "/images/food/moreno-bakery-pork-sandwich.jpg" },
-          { name: "Steak Sandwich", size: '9"', price: "$12.50", description: "Philly-style sliced steak, mojo, Swiss cheese, and Moreno mayonnaise.", priceNote: '12" double meat +$5', image: "/images/food/moreno-bakery-steak-sandwich.jpg" },
-          { name: "Ropa Vieja Sandwich", size: '9"', price: "$12.50", description: "Tender shredded beef in a sauce of tomato, onion, bell pepper, garlic, and cumin on Tampa Cuban bread.", priceNote: '12" double meat +$5', image: "/images/food/moreno-bakery-ropa-vieja-sandwich.jpg" },
+          { name: "Cuban Sandwich", size: '9"', price: "$11.50", description: "House-made pork, ham, salami, Swiss cheese, sliced dill pickles, and Moreno mayonnaise.", priceNote: '12" double meat +$5', image: "/images/food/moreno-bakery-cuban-sandwich.jpg" },
+          { name: "Media Noche", size: '8"', price: "$11.50", description: "Same ingredients as the Cuban Sandwich, but on a sweet egg bread.", image: "/images/food/moreno-bakery-media-noche-8in.jpg" },
+          { name: "Pork Sandwich", size: '9"', price: "$13.00", description: "House-made pork, Swiss cheese, Moreno mayonnaise and mojo on authentic Tampa Cuban bread.", priceNote: '12" double meat +$5', image: "/images/food/moreno-bakery-pork-sandwich.jpg" },
+          { name: "Steak Sandwich", size: '9"', price: "$13.00", description: "Philly-style sliced steak, mojo, Swiss cheese, and Moreno mayonnaise.", priceNote: '12" double meat +$5', image: "/images/food/moreno-bakery-steak-sandwich.jpg" },
+          { name: "Ropa Vieja Sandwich", size: '9"', price: "$13.00", description: "Tender shredded beef in a sauce of tomato, onion, bell pepper, garlic, and cumin on Tampa Cuban bread.", priceNote: '12" double meat +$5', image: "/images/food/moreno-bakery-ropa-vieja-sandwich.jpg" },
           { name: "Chicken Salad Sandwich", size: '9"', price: "$11.00", description: "House-made chicken salad on your choice of bread with cheese, lettuce and tomato.", priceNote: '12" double meat +$5', image: "/images/food/moreno-bakery-chicken-salad-sandwich.jpg" },
           { name: "Italian BLT", size: '9"', price: "$9.50", description: "Applewood smoked bacon, pesto mayonnaise, provolone cheese, romaine lettuce and sliced tomatoes.", priceNote: '12" double meat +$5', image: "/images/food/moreno-bakery-italian-blt.jpg" },
           { name: "Meatball Sandwich", price: "$11.00", description: "House-made meatballs with provolone and marinara sauce.", image: "/images/food/moreno-bakery-meatball-sandwich.jpg" },
