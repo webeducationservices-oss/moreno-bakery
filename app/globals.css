@@ -125,6 +125,17 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+/* Stop the page from sliding side to side on phones */
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+@supports not (overflow-x: clip) {
+  body { overflow-x: hidden; }
+}
+
 body {
   font-family: var(--font-body);
   font-weight: 500;
