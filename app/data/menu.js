@@ -120,7 +120,7 @@ export const BAKERY_CATEGORIES = [
   {
     id: "cupcakes",
     name: "Cupcakes",
-    description: "Handmade cupcakes in classic and creative flavors, baked fresh daily. Please note these designs change seasonally and are not always the",
+    description: "Handmade cupcakes in classic and creative flavors, baked fresh daily. Please note that these designs change seasonally and will not always be the same as shown in these pictures. For specialty cupcake orders visit our custom cupcake section on our website to place your order or call the store ",
     image: "/images/food/moreno-bakery-french-vanilla-cupcake.jpg",
     items: [
       { name: "French Vanilla Cupcake", price: "$4.50", description: "Vanilla cupcake topped with vanilla buttercream.", image: "/images/food/moreno-bakery-french-vanilla-cupcake.jpg" },
