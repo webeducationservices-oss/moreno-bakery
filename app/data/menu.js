@@ -357,6 +357,10 @@ export const BREAKFAST_CATEGORIES = [
       { name: "Hot Chocolate", price: "$5.60", description: "Comes in 12oz. or 16oz. serving (Does not contain any coffee)" },
       { name: "Americano", price: "$4.30", description: "American style black coffee with espresso." },
       { name: "Cortadito", price: "$5.00", description: "One shot of espresso and milk *Mini version of a cafe con leche*" },
+      { name: "Colada", price: "$8.00", description: "Double shot of espresso" },
+      { name: "Iced Americano", price: "$6.50", description: "Iced american style black coffee with espresso." },
+      { name: "Cafe con leche", price: "$5.50", description: "12 oz. or 16 oz. cafe con leche – Espresso with milk" },
+      { name: "Iced Cafe con leche", price: "$6.50", description: "20 oz. or 32 oz. cafe con leche – Iced espresso with milk" },
     ],
   },
 ];
