@@ -402,6 +402,7 @@ export const FOOD_CATEGORIES = [
         items: [
           { name: "Arroz con Pollo", price: "$16.00", description: "A traditional Tampa favorite. Served with choice of two sides.", image: "/images/food/moreno-bakery-arroz-con-pollo.jpg" },
           { name: "Fried Rice", price: "$16.00", description: "Jasmine rice with pork, ham, chicken, eggs, bean sprouts, soy sauce and spices. Served with choice of two sides.", image: "/images/food/moreno-bakery-fried-rice.jpg" },
+          { name: "Chicken Tenders", price: "$16.00", description: "Tender white meat, breaded and fried. Served with choice of two sides.", image: "/images/food/moreno-bakery-chicken-tenders.jpg" },
         ],
       },
       {
