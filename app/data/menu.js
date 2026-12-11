@@ -288,7 +288,7 @@ export const BAKERY_CATEGORIES = [
     image: "/images/food/moreno-bakery-flan-de-queso.jpg",
     items: [
       { name: "Bread Pudding (Cuban Style)", price: "Mini $3.50 / 6.5\" Whole $10", description: "Traditional Cuban-style bread pudding baked in-house.", image: "/images/food/moreno-bakery-bread-pudding-cuban-style.jpg" },
-      { name: "Flan de Queso", price: "Mini $3.50 / 6.5\" Whole $10", description: "Creamy Cuban cheese flan — silky smooth with caramel.", image: "/images/food/moreno-bakery-flan-de-queso.jpg" },
+      { name: "Flan de Queso", price: "Mini $3.00 / 6.5\" Whole $9", description: "Creamy Cuban cheese flan — silky smooth with caramel.", image: "/images/food/moreno-bakery-flan-de-queso.jpg" },
     ],
   },
   {
@@ -317,7 +317,7 @@ export const BAKERY_CATEGORIES = [
       { name: "Guava Almond Cross", price: "$3.50", description: "Almond paste cookie with a sweet guava center.", tag: "Gluten Free", image: "/images/food/moreno-bakery-guava-almond-cross.jpg" },
       { name: "Brownie Cookies", price: "$3.00", description: "Fudgy chocolate brownie baked in cookie form.", tag: "Gluten Free", image: "/images/food/moreno-bakery-gf-brownie-cookies.jpg" },
       { name: "Macaroons", price: "Half lb $7.00", description: "Chewy coconut macaroons, golden-toasted on the outside.", tag: "Gluten Free", image: "/images/food/moreno-bakery-macaroons-half-lb.jpg" },
-      { name: "Flan de Queso", price: "Mini $3.00 / 6.5\" $9.00", description: "Creamy Cuban cheese flan.", tag: "Gluten Free", image: "/images/food/moreno-bakery-gf-flan-de-queso.jpg" },
+      { name: "Flan de Queso", price: "Mini $3.50 / 6.5\" $10.00", description: "Creamy Cuban cheese flan.", tag: "Gluten Free", image: "/images/food/moreno-bakery-gf-flan-de-queso.jpg" },
       { name: "Pan de Bono", price: "$3.00", description: "Colombian cheese roll made with yuca starch and queso fresco.", tag: "Gluten Free", image: "/images/food/moreno-bakery-pan-de-bono.jpg" },
     ],
   },
