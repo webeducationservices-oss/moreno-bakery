@@ -155,7 +155,7 @@ export const BAKERY_CATEGORIES = [
   {
     id: "cakes",
     name: "Cakes & Cheesecakes",
-    description: "Individual slices, whole cheesecakes, and custom cakes for any occasion. Custom cakes start at $45.",
+    description: "Individual slices, whole cheesecakes, and custom cakes for any occasion. Custom cakes start at $45. Please note these designs vary daily. If you would like to see our designs of the day for a specific date, feel free to call the store and ask for a picture of our available cakes.",
     image: "/images/food/moreno-bakery-cheesecakes.jpg",
     items: [
       { name: "Plain Cheesecake", price: "Personal $4.50 / 8\" $30", description: "Classic New York-style cheesecake.", image: "/images/food/moreno-bakery-cheesecakes.jpg" },
