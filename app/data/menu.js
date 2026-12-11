@@ -124,10 +124,7 @@ export const BAKERY_CATEGORIES = [
     image: "/images/food/moreno-bakery-french-vanilla-cupcake.jpg",
     items: [
       { name: "French Vanilla Cupcake", price: "$4.50", description: "Vanilla cupcake topped with vanilla buttercream.", image: "/images/food/moreno-bakery-french-vanilla-cupcake.jpg" },
-      { name: "Chocolate Mousse Cupcake", price: "$4.50", description: "Chocolate cupcake filled with chocolate mousse, iced with chocolate buttercream, finished with drizzled chocolate and shaved chocolate.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake.jpg" },
-      { name: "Chocolate Bon Bon", description: "Chocolate cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake.jpg" },
-      { name: "Mocha Bon Bon", description: "Mocha cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake.jpg" },
-      { name: "Almond Joy Bon Bon", description: "Almond Joy cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake.jpg" },
+      { name: "Chocolate Mousse Cupcake", price: "$4.50", description: "Chocolate cupcake filled with chocolate mousse, iced with chocolate buttercream, finished with drizzled chocolate and shaved chocolate.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake-prev-20hbpm.jpg" },
       { name: "German Chocolate Cupcake", price: "$4.50", description: "Chocolate cupcake with German chocolate filling on top (contains coconut and pecans) with a border of our dark chocolate buttercream.", image: "/images/food/moreno-bakery-german-chocolate-cupcake.jpg" },
       { name: "Red Velvet Cupcake", price: "$4.50", description: "Traditional red velvet cake with cream cheese frosting.", image: "/images/food/moreno-bakery-red-velvet-cupcake.jpg" },
       { name: "Boston Crème Cupcake", price: "$4.50", description: "Yellow cupcake filled with custard mixed with whipped topping, covered with chocolate ganache.", image: "/images/food/moreno-bakery-boston-creme-cupcake.jpg" },
@@ -150,6 +147,9 @@ export const BAKERY_CATEGORIES = [
       { name: "Pumpkin Spice Cupcake", price: "$5.50", description: "Pumpkin cupcake topped with maple cream cheese buttercream.", tag: "Seasonal", image: "/images/food/moreno-bakery-pumpkin-spice-cupcake.jpg" },
       { name: "Bacardi Rum Cupcake", price: "$6.50", description: "Vanilla or chocolate cupcake sprayed with Bacardi syrup, filled with Bacardi custard, and decorated with Bacardi buttercream.", tag: "Seasonal", image: "/images/food/moreno-bakery-bacardi-rum-cupcake.jpg" },
       { name: "Grab-n-Go Platter", price: "$39.00", description: "13 smaller personal-size assorted cupcakes — perfect for sharing or gifting.", image: "/images/food/moreno-bakery-grab-n-go-cupcake-platter.jpg" },
+      { name: "Chocolate Bon Bon", description: "Chocolate cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake.jpg" },
+      { name: "Mocha Bon Bon", description: "Mocha cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake.jpg" },
+      { name: "Almond Joy Bon Bon", description: "Almond Joy cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake.jpg" },
     ],
   },
   {
@@ -239,7 +239,7 @@ export const BAKERY_CATEGORIES = [
       { name: "Cinnamon Roll", price: "$3.00", description: "Soft, swirled dough with cinnamon sugar and sweet glaze.", image: "/images/food/moreno-bakery-cinnamon-roll.jpg" },
       { name: "Cinnamon Sticks", price: "$2.50", description: "Flaky pastry sticks dusted with cinnamon sugar.", image: "/images/food/moreno-bakery-cinnamon-sticks.jpg" },
       { name: "Sticky Buns", price: "$3.50", description: "Warm caramel-topped buns with pecans and cinnamon.", image: "/images/food/moreno-bakery-sticky-buns.jpg" },
-      { name: "Crumb Cake", price: "$3.30", description: "Buttery cake topped with a generous layer of crumb topping.", image: "/images/food/moreno-bakery-russian-coffee-cake.jpg" },
+      { name: "Crumb Cake", price: "$3.30", description: "Buttery cake topped with a generous layer of crumb topping. Flavors: chocolate, blueberry, glazed, and powdered sugar.", image: "/images/food/moreno-bakery-russian-coffee-cake.jpg" },
       { name: "Elephant Ears (Palmiers)", price: "$2.65", description: "Crispy, caramelized puff pastry shaped like a palm leaf.", image: "/images/food/moreno-bakery-elephant-ears-palmiers.jpg" },
       { name: "Chocolate Dipped Elephant Ears", price: "$2.65", description: "Our classic palmier dipped in rich chocolate.", image: "/images/food/moreno-bakery-chocolate-dipped-elephant-ears.jpg" },
       { name: "Vanilla Gooey Butter Cake", price: "$3.50", description: "St. Louis-style cake with a rich, gooey custard center.", image: "/images/food/moreno-bakery-gooey-butter-cake.jpg" },
@@ -312,8 +312,8 @@ export const BAKERY_CATEGORIES = [
     image: "/images/food/moreno-bakery-breakfast-egg-sandwich.jpg",
     items: [
       { name: "Breakfast Egg Sandwich", price: "$10.50", description: "9\" Cuban bread with scrambled eggs and your choice of bacon, ham or sausage, plus your choice of American, cheddar, provolone or Swiss cheese.", image: "/images/food/moreno-bakery-breakfast-egg-sandwich.jpg" },
-      { name: "Butter Tostada", price: "9\" $2.25 / 12\" $3.25", description: "Cuban bread with butter, toasted.", image: "/images/food/moreno-bakery-cheese-tostada.jpg" },
-      { name: "Cheese Tostada", price: "9\" $3.50 / 12\" $5.00", description: "Cuban bread with butter and your choice of cheese, toasted.", image: "/images/food/moreno-bakery-cheese-tostada.jpg" },
+      { name: "Butter Tostada", price: "9\" $2.25 / 12\" $3.25", description: "Cuban bread with butter, toasted.", image: "/images/food/moreno-bakery-cheese-tostada-prev-tbxgni.jpg" },
+      { name: "Cheese Tostada", price: "9\" $3.50 / 12\" $5.00", description: "Cuban bread with butter and your choice of cheese, toasted.", image: "/images/food/moreno-bakery-cheese-tostada-prev-tbxgni.jpg" },
       { name: "Meat & Cheese Tostada", price: "Sausage/Bacon $5.50 | Ham $6.50 | Croqueta $7.50", description: "9\" Cuban bread with butter and your choice of meat and cheese, toasted. Also available in 12\".", image: "/images/food/moreno-bakery-cheese-tostada.jpg" },
       { name: "Ham Croquetas", price: "$1.25", description: "Traditional Cuban ham croquettes.", image: "/images/food/moreno-bakery-ham-croquetas.jpg" },
       { name: "Chicken Empanadas", price: "$3.50", description: "Savory chicken-filled pastry, baked golden.", image: "/images/food/moreno-bakery-chicken-empanadas.jpg" },
@@ -324,7 +324,7 @@ export const BAKERY_CATEGORIES = [
       { name: "Danish", price: "$3.00", description: "Blueberry, Cheese, Cherry, or Guava & Cheese.", image: "/images/food/moreno-bakery-breakfast-danish.jpg" },
       { name: "Turnovers", price: "$2.65–$2.90", description: "Apple, Cherry, Guava, Quesitos, or Guava & Cheese.", image: "/images/food/moreno-bakery-breakfast-turnovers.jpg" },
       { name: "Sticky Buns", price: "$3.50", description: "Warm caramel-topped buns with pecans and cinnamon.", image: "/images/food/moreno-bakery-sticky-buns.jpg" },
-      { name: "Crumb Cake", price: "$3.30", description: "Buttery cake topped with a generous layer of crumb topping.", image: "/images/food/moreno-bakery-russian-coffee-cake.jpg" },
+      { name: "Crumb Cake", price: "$3.30", description: "Buttery cake topped with a generous layer of crumb topping. Flavors: chocolate, blueberry, glazed, and powdered sugar.", image: "/images/food/moreno-bakery-russian-coffee-cake.jpg" },
     ],
   },
 ];
@@ -357,8 +357,8 @@ export const FOOD_CATEGORIES = [
         name: "Breakfast Sandwiches",
         items: [
           { name: "Breakfast Egg Sandwich", size: '9"', price: "$10.50", description: "Cuban bread with scrambled eggs and your choice of bacon, ham or sausage with cheese.", image: "/images/food/moreno-bakery-breakfast-egg-sandwich.jpg" },
-          { name: "Butter Tostada", size: '9"', price: "$2.25", description: "Cuban bread with butter, pressed.", priceNote: '12" $3.25', image: "/images/food/moreno-bakery-cheese-tostada.jpg" },
-          { name: "Cheese Tostada", size: '9"', price: "$3.50", description: "Cuban bread with butter and your choice of cheese, pressed.", priceNote: '12" $5.00', image: "/images/food/moreno-bakery-cheese-tostada.jpg" },
+          { name: "Butter Tostada", size: '9"', price: "$2.25", description: "Cuban bread with butter, pressed.", priceNote: '12" $3.25', image: "/images/food/moreno-bakery-cheese-tostada-prev-tbxgni.jpg" },
+          { name: "Cheese Tostada", size: '9"', price: "$3.50", description: "Cuban bread with butter and your choice of cheese, pressed.", priceNote: '12" $5.00', image: "/images/food/moreno-bakery-cheese-tostada-prev-tbxgni.jpg" },
         ],
       },
     ],
@@ -399,7 +399,7 @@ export const FOOD_CATEGORIES = [
       {
         name: "$18 Combos",
         items: [
-          { name: "Lamb Shank", price: "$18.00", description: "Cooked in marsala wine with rosemary, olives, onion, peppers, garlic, and cumin. Served with choice of two sides.", image: "/images/food/moreno-bakery-lamb-shank.jpg" },
+          { name: "Lamb Shank", price: "$18.00", description: "Cooked in marsala wine with rosemary, olives, onion, peppers, garlic, and cumin. Served with choice of two sides.", tag: "Seasonal", image: "/images/food/moreno-bakery-lamb-shank.jpg" },
           { name: "Shrimp Enchilado", price: "$18.00", description: "Shrimp in a tomato wine sauce with onions, garlic, and smoked paprika. Served with choice of two sides.", image: "/images/food/moreno-bakery-shrimp-enchilado.jpg" },
           { name: "Fried Shrimp", price: "$18.00", description: "Shrimp fried in corn meal, flour and Louisiana seasoning. Served with choice of two sides.", image: "/images/food/moreno-bakery-fried-shrimp.jpg" },
         ],
@@ -419,7 +419,7 @@ export const FOOD_CATEGORIES = [
     description: "Homemade sides starting at $4 each — rice, plantains, mac & cheese, and more.",
     image: "/images/food/moreno-bakery-plantains-maduros.jpg",
     items: [
-      { name: "Mashed Potatoes", price: "Sm. $4.00 / Med. $7.00 / Lg. $14.00", description: "Creamy homemade mashed potatoes.", image: "/images/food/moreno-bakery-mashed-potatoes.jpg" },
+      { name: "Mashed Potatoes", price: "$4.00 ", description: "Creamy homemade mashed potatoes.", image: "/images/food/moreno-bakery-mashed-potatoes.jpg" },
       { name: "Collard Greens", price: "Sm. $4.00 / Med. $7.00 / Lg. $14.00", description: "Slow-cooked Southern-style collard greens.", image: "/images/food/moreno-bakery-collard-greens.jpg" },
       { name: "Yuca", price: "Sm. $4.00 / Med. $7.00 / Lg. $14.00", description: "Tender boiled yuca with garlic mojo sauce.", tag: "Vegetarian", image: "/images/food/moreno-bakery-yuca.jpg" },
       { name: "Spinach Gratin", price: "Sm. $4.00 / Med. $7.00 / Lg. $14.00", description: "Creamy baked spinach with a golden cheese top.", tag: "Vegetarian", image: "/images/food/moreno-bakery-spinach-gratin.jpg" },
