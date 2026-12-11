@@ -9,19 +9,19 @@ import styles from "./page.module.css";
 const INQUIRY_TYPES = ["General", "Catering", "Wedding Cake", "Cake Order"];
 
 const CAKE_SIZES = [
-  { label: '8" Round', serves: "12–16", price: "$50" },
-  { label: "1/4 Sheet", serves: "30–40", price: "$65" },
-  { label: "1/2 Sheet", serves: "70–90", price: "$105" },
-  { label: "Full Sheet", serves: "150–200", price: "$180" },
-  { label: "Heart Shaped (Single Layer)", price: "$40" },
-  { label: "Heart Shaped (Double Layer)", price: "$75" },
-  { label: '6" Round', price: "$45" },
-  { label: '6" Square', price: "$50" },
-  { label: '8" Square', price: "$60" },
-  { label: '10" Round', price: "$65" },
-  { label: '10" Square', price: "$75" },
-  { label: '12" Round', price: "$100" },
-  { label: '12" Square', price: "$120" },
+  { label: '8" Round', serves: "12–16", price: "$55" },
+  { label: "1/4 Sheet", serves: "30–40", price: "$75" },
+  { label: "1/2 Sheet", serves: "70–90", price: "$120" },
+  { label: "Full Sheet", serves: "150–200", price: "$210" },
+  { label: "Heart Shaped (Single Layer)", price: "$50" },
+  { label: "Heart Shaped (Double Layer)", price: "$85" },
+  { label: '6" Round', price: "$55" },
+  { label: '6" Square', price: "$60" },
+  { label: '8" Square', price: "$65" },
+  { label: '10" Round', price: "$75" },
+  { label: '10" Square', price: "$90" },
+  { label: '12" Round', price: "$105" },
+  { label: '12" Square', price: "$125" },
   { label: "Other", serves: "Custom" },
 ];
 
