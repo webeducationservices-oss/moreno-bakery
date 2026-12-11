@@ -690,7 +690,8 @@ function CakeOrderForm({ onSubmit, sending, onStepChange }) {
                 <button type="button" key={size.label} className={`${styles.cakeStyleBtn} ${data.cakeSize === size.label ? styles.cakeStyleBtnActive : ""}`} onClick={() => update("cakeSize", size.label)}>
                   <strong>{size.label}</strong>
                   <br />
-                  <small>Serves {size.serves}</small>
+                  {size.price && <small>From {size.price}<br /></small>}
+                  {size.serves && <small>Serves {size.serves}</small>}
                 </button>
               ))}
             </div>
