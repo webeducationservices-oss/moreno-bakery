@@ -218,7 +218,7 @@ export const BAKERY_CATEGORIES = [
       { name: "Black & White Cookie", price: "$3.50", description: "Classic New York-style cookie with half vanilla and half chocolate icing.", image: "/images/food/moreno-bakery-black-and-white-cookie.jpg" },
       { name: "Peanut Butter Cookies", price: "$3.00", description: "Rich, buttery peanut butter cookie with a soft crumb.", image: "/images/food/moreno-bakery-peanut-butter-cookies.jpg" },
       { name: "Oatmeal Raisin Walnut Cookies", price: "$3.00", description: "Hearty oats with plump raisins and toasted walnuts.", image: "/images/food/moreno-bakery-oatmeal-raisin-walnut-cookies.jpg" },
-      { name: "Gingerbread Cookie", price: "Small $2.00 / Large $3.00", description: "Spiced gingerbread with warm cinnamon and molasses flavor.", image: "/images/food/moreno-bakery-gingerbread-cookie.jpg" },
+      { name: "Gingerbread Cookie", price: "Small $2.00 / Large $3.50", description: "Spiced gingerbread with warm cinnamon and molasses flavor.", image: "/images/food/moreno-bakery-gingerbread-cookie.jpg" },
       { name: "Chinese Marble Cookie", price: "$3.00", description: "Vanilla and chocolate dough swirled together in a buttery shortbread.", image: "/images/food/moreno-bakery-chinese-marble-cookie.jpg" },
       { name: "Sprinkle Cookie", price: "$3.00", description: "Buttery sugar cookie coated in colorful rainbow sprinkles.", image: "/images/food/moreno-bakery-sprinkle-cookie.jpg" },
       { name: "Brownie Cookies", price: "$3.00", description: "Fudgy chocolate brownie baked in cookie form — rich and chewy.", image: "/images/food/moreno-bakery-brownie-cookie.jpg" },
