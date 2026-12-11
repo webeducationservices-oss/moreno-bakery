@@ -124,7 +124,7 @@ export const BAKERY_CATEGORIES = [
     image: "/images/food/moreno-bakery-french-vanilla-cupcake.jpg",
     items: [
       { name: "French Vanilla Cupcake", price: "$4.50", description: "Vanilla cupcake topped with vanilla buttercream.", image: "/images/food/moreno-bakery-french-vanilla-cupcake.jpg" },
-      { name: "Chocolate Mousse Cupcake", price: "$4.50", description: "Chocolate cupcake filled with chocolate mousse, iced with chocolate buttercream, finished with drizzled chocolate and shaved chocolate.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake.jpg" },
+      { name: "Chocolate Mousse Cupcake", price: "$4.50", description: "Chocolate cupcake filled with chocolate mousse, iced with chocolate buttercream, finished with drizzled chocolate and shaved chocolate.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake-prev-20hbpm.jpg" },
       { name: "Chocolate Bon Bon", description: "Chocolate cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake.jpg" },
       { name: "Mocha Bon Bon", description: "Mocha cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake.jpg" },
       { name: "Almond Joy Bon Bon", description: "Almond Joy cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake.jpg" },
