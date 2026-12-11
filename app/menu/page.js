@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { BAKERY_CATEGORIES, FOOD_CATEGORIES, CATERING_CATEGORIES } from "../data/menu";
+import { BAKERY_CATEGORIES, BREAKFAST_CATEGORIES, FOOD_CATEGORIES, CATERING_CATEGORIES } from "../data/menu";
 import styles from "./menu.module.css";
 
 export const metadata = {
