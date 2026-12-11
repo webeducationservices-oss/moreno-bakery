@@ -100,7 +100,7 @@ export const CATERING_CATEGORIES = [
   {
     id: "catering-cakes",
     name: "Custom Cakes",
-    description: "Mix and match from 10+ cake flavors, 18 fillings, and 13 icings. Starting at $45.",
+    description: "Mix and match from 10+ cake flavors, 18 fillings, and 13 icings. Starting at $50.",
     image: "/images/food/moreno-bakery-8in-round-cake.jpg",
     items: [
       { name: "8\" Round Cake", price: "Starting at $50", description: "Serves up to 14. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-8in-round-cake.jpg" },
