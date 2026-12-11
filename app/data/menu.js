@@ -249,7 +249,7 @@ export const BAKERY_CATEGORIES = [
       { name: "Cream Horns", price: "$3.50", description: "Bavarian Cream or Whipped Cream filling.", image: "/images/food/moreno-bakery-cream-horns.jpg" },
       { name: "Napoleon", price: "$3.50", description: "Puff pastry layered with custard and topped with white icing and chocolate ganache.", image: "/images/food/moreno-bakery-napoleon-pastry.jpg" },
       { name: "Dulce de Leche Napoleon", price: "$3.50", description: "Flaky puff pastry layered with rich dulce de leche cream.", image: "/images/food/moreno-bakery-dulce-de-leche-napoleon.jpg" },
-      { name: "Mini Cannoli", price: "$2.50", description: "Powdered with mini chocolate chips, chocolate dipped, or chocolate filled & dipped.", image: "/images/food/moreno-bakery-mini-cannolis.jpg" },
+      { name: "Mini Cannoli", price: "$2.85", description: "Powdered with mini chocolate chips, chocolate dipped, or chocolate filled & dipped.", image: "/images/food/moreno-bakery-mini-cannolis.jpg" },
       { name: "Danish", price: "$3.00", description: "Blueberry, Cheese, Cherry, or Guava & Cheese.", image: "/images/food/moreno-bakery-danish-pastry.jpg" },
       { name: "Turnovers", price: "$2.65 / Guava & Cheese $2.90", description: "Apple, Cherry, Guava, or Quesitos. Miniature versions available by special order.", image: "/images/food/moreno-bakery-turnovers.jpg" },
       { name: "Cinnamon Roll", price: "$3.00", description: "Soft, swirled dough with cinnamon sugar and sweet glaze.", image: "/images/food/moreno-bakery-cinnamon-roll.jpg" },
