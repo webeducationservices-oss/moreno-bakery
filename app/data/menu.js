@@ -357,7 +357,7 @@ export const FOOD_CATEGORIES = [
         name: "Breakfast Sandwiches",
         items: [
           { name: "Breakfast Egg Sandwich", size: '9"', price: "$10.50", description: "Cuban bread with scrambled eggs and your choice of bacon, ham or sausage with cheese.", image: "/images/food/moreno-bakery-breakfast-egg-sandwich.jpg" },
-          { name: "Butter Tostada", size: '9"', price: "$2.25", description: "Cuban bread with butter, pressed.", priceNote: '12" $3.25', image: "/images/food/moreno-bakery-cheese-tostada.jpg" },
+          { name: "Butter Tostada", size: '9"', price: "$2.25", description: "Cuban bread with butter, pressed.", priceNote: '12" $3.25', image: "/images/food/moreno-bakery-cheese-tostada-prev-tbxgni.jpg" },
           { name: "Cheese Tostada", size: '9"', price: "$3.50", description: "Cuban bread with butter and your choice of cheese, pressed.", priceNote: '12" $5.00', image: "/images/food/moreno-bakery-cheese-tostada.jpg" },
         ],
       },
