@@ -170,7 +170,7 @@ export const BAKERY_CATEGORIES = [
       { name: "Heart Shaped Red Velvet Cake", description: "Heart-shaped red velvet with cream cheese frosting.", image: "/images/food/moreno-bakery-heart-shaped-red-velvet-cake.jpg" },
       { name: "Heart Shaped Vanilla Cake", description: "Classic heart-shaped vanilla cake.", image: "/images/food/moreno-bakery-heart-shaped-vanilla-cake-prev-iq63nj.jpg" },
       { name: "Heart Shaped Cookies & Cream Cake", price: "$35.00", description: "Heart-shaped chocolate cake filled and covered with Oreo buttercream.", image: "/images/food/moreno-bakery-heart-shaped-vanilla-cake.jpg" },
-      { name: "Heart Shaped Marble Cake", price: "$35.00", description: "Chocolate and vanilla cake marbled together in a heart shape.", image: "/images/food/moreno-bakery-heart-shaped-vanilla-cake.jpg" },
+      { name: "Heart Shaped Marble Cake", price: "$35.00", description: "Chocolate and vanilla cake marbled together in a heart shape.", image: "/images/food/moreno-bakery-heart-shaped-vanilla-cake-prev-l2eocu.jpg" },
       { name: "8\" French Vanilla Cake", price: "$45.00", description: "Vanilla cake filled with vanilla buttercream and iced with vanilla buttercream.", image: "/images/food/moreno-bakery-8in-round-cake.jpg" },
       { name: "8\" Marble Cake", price: "$45.00", description: "A classic marble cake with swirled layers of vanilla and chocolate.", image: "/images/food/moreno-bakery-8in-round-cake.jpg" },
       { name: "8\" Chocolate Mousse Cake", price: "$45.00", description: "Chocolate sponge cake layered with creamy chocolate mousse.", image: "/images/food/moreno-bakery-8in-round-cake.jpg" },
