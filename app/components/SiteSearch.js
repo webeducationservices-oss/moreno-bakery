@@ -31,6 +31,7 @@ function buildIndex() {
     });
   };
   add(BAKERY_CATEGORIES, "Bakery Menu", "/menu/bakery");
+  add(BREAKFAST_CATEGORIES, "Breakfast Menu", "/menu/breakfast");
   add(FOOD_CATEGORIES, "Food Menu", "/menu/food");
   add(CATERING_CATEGORIES, "Catering Menu", "/menu/catering");
   return rows;
