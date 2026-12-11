@@ -123,7 +123,7 @@ export const BAKERY_CATEGORIES = [
     description: "Handmade cupcakes in classic and creative flavors, baked fresh daily. Please note that these designs change seasonally and will not always be the same as shown in these pictures. For specialty cupcake orders visit our custom cupcake section on our website to place your order or call the store ",
     image: "/images/food/moreno-bakery-french-vanilla-cupcake.jpg",
     items: [
-      { name: "French Vanilla Cupcake", price: "$4.50", description: "Vanilla cupcake topped with vanilla buttercream.", image: "/images/food/moreno-bakery-french-vanilla-cupcake.jpg" },
+      { name: "French Vanilla Cupcake", price: "$5.00", description: "Vanilla cupcake topped with vanilla buttercream.", image: "/images/food/moreno-bakery-french-vanilla-cupcake.jpg" },
       { name: "Chocolate Mousse Cupcake", price: "$4.50", description: "Chocolate cupcake filled with chocolate mousse, iced with chocolate buttercream, finished with drizzled chocolate and shaved chocolate.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake-prev-20hbpm.jpg" },
       { name: "German Chocolate Cupcake", price: "$4.50", description: "Chocolate cupcake with German chocolate filling on top (contains coconut and pecans) with a border of our dark chocolate buttercream.", image: "/images/food/moreno-bakery-german-chocolate-cupcake.jpg" },
       { name: "Red Velvet Cupcake", price: "$4.50", description: "Traditional red velvet cake with cream cheese frosting.", image: "/images/food/moreno-bakery-red-velvet-cupcake.jpg" },
