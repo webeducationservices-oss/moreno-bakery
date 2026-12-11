@@ -158,7 +158,7 @@ export const BAKERY_CATEGORIES = [
     description: "Individual slices, whole cheesecakes, and custom cakes for any occasion. Custom cakes start at $45. Please note these designs vary daily. If you would like to see our designs of the day, feel free to call the store and ask for a picture of our available cakes.",
     image: "/images/food/moreno-bakery-cheesecakes.jpg",
     items: [
-      { name: "Individual Cheesecakes", price: "Personal $4.50/Large 8\" Plain cheesecake $30", description: "Classic New York-style cheesecake. Flavors: strawberry-topped (+$), plain, chocolate chip and guava swirl.", image: "/images/food/moreno-bakery-cheesecakes.jpg" },
+      { name: "Individual Cheesecakes", price: "Personal $4.50/Large 8\" Plain cheesecake $35", description: "Classic New York-style cheesecake. Flavors: strawberry-topped (+$), plain, chocolate chip and guava swirl.", image: "/images/food/moreno-bakery-cheesecakes.jpg" },
       { name: "Chocolate Chip Cheesecake", price: "Personal $5.00 / 8\" $35", description: "Creamy cheesecake loaded with chocolate chips.", image: "/images/food/moreno-bakery-chocolate-chip-cheesecake.jpg" },
       { name: "Guava Swirl Cheesecake", price: "Personal $5.00 / 8\" $35", description: "Creamy cheesecake with a beautiful guava swirl.", image: "/images/food/moreno-bakery-guava-swirl-cheesecake.jpg" },
       { name: "Cherry-Topped Cheesecake", price: "Personal $5.00 / 8\" $35", description: "Classic cheesecake topped with glazed cherries.", image: "/images/food/moreno-bakery-cherry-topped-cheesecake.jpg" },
