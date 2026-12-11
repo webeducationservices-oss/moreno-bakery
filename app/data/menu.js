@@ -124,7 +124,7 @@ export const BAKERY_CATEGORIES = [
     image: "/images/food/moreno-bakery-french-vanilla-cupcake.jpg",
     items: [
       { name: "French Vanilla Cupcake", price: "$5.00", description: "Vanilla cupcake topped with vanilla buttercream.", image: "/images/food/moreno-bakery-french-vanilla-cupcake.jpg" },
-      { name: "Chocolate Mousse Cupcake", price: "$4.50", description: "Chocolate cupcake filled with chocolate mousse, iced with chocolate buttercream, finished with drizzled chocolate and shaved chocolate.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake-prev-20hbpm.jpg" },
+      { name: "Chocolate Mousse Cupcake", price: "$5.00", description: "Chocolate cupcake filled with chocolate mousse, iced with chocolate buttercream, finished with drizzled chocolate and shaved chocolate.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake-prev-20hbpm.jpg" },
       { name: "German Chocolate Cupcake", price: "$4.50", description: "Chocolate cupcake with German chocolate filling on top (contains coconut and pecans) with a border of our dark chocolate buttercream.", image: "/images/food/moreno-bakery-german-chocolate-cupcake.jpg" },
       { name: "Red Velvet Cupcake", price: "$4.50", description: "Traditional red velvet cake with cream cheese frosting.", image: "/images/food/moreno-bakery-red-velvet-cupcake.jpg" },
       { name: "Boston Crème Cupcake", price: "$5.00", description: "Yellow cupcake filled with custard mixed with whipped topping, covered with chocolate ganache.", image: "/images/food/moreno-bakery-boston-creme-cupcake.jpg" },
