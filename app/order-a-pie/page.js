@@ -4,7 +4,7 @@ import { useState } from "react";
 import { BAKERY_CATEGORIES } from "../data/menu";
 import styles from "./page.module.css";
 
-const PIE_FLAVORS = (BAKERY_CATEGORIES.find((c) => c.id === "pies")?.items || []).map((p) => p.name);
+const PIE_FLAVORS = (BAKERY_CATEGORIES.find((c) => c.id === "pies")?.items || []).map((p) => p.name).filter((name) => name !== "Dutch Apple Pie");
 const PIE_SIZES = ['3"', '5"', '9"'];
 const PIE_TOPPINGS = ["Smooth top w/ icing", "Smooth top no icing", "Dutch crumble topping", "Lattice top"];
 
