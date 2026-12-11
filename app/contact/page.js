@@ -9,10 +9,19 @@ import styles from "./page.module.css";
 const INQUIRY_TYPES = ["General", "Catering", "Wedding Cake", "Cake Order"];
 
 const CAKE_SIZES = [
-  { label: '8" Round', serves: "12–16" },
-  { label: "1/4 Sheet", serves: "30–40" },
-  { label: "1/2 Sheet", serves: "70–90" },
-  { label: "Full Sheet", serves: "150–200" },
+  { label: '8" Round', serves: "12–16", price: "$55" },
+  { label: "1/4 Sheet", serves: "30–40", price: "$75" },
+  { label: "1/2 Sheet", serves: "70–90", price: "$120" },
+  { label: "Full Sheet", serves: "150–200", price: "$210" },
+  { label: "Heart Shaped (Single Layer)", price: "$50" },
+  { label: "Heart Shaped (Double Layer)", price: "$85" },
+  { label: '6" Round', price: "$55" },
+  { label: '6" Square', price: "$60" },
+  { label: '8" Square', price: "$65" },
+  { label: '10" Round', price: "$75" },
+  { label: '10" Square', price: "$90" },
+  { label: '12" Round', price: "$105" },
+  { label: '12" Square', price: "$125" },
   { label: "Other", serves: "Custom" },
 ];
 
@@ -606,7 +615,12 @@ function CakeOrderForm({ onSubmit, sending, onStepChange }) {
             <div className="form-group">
               <label htmlFor="co-date" className="form-label">Pickup / Delivery Date</label>
               <input type="date" id="co-date" className="form-input" required min={minPickupDate} value={data.pickupDate} onChange={(e) => setData((prev) => ({ ...prev, pickupDate: e.target.value, pickupTime: "" }))} />
-              <p style={{ fontSize: "0.85rem", color: "#6a6560", marginTop: "6px" }}>Orders need at least 3 days&apos; notice.</p>
+              <p style={{ fontSize: "0.85rem", color: "#6a6560", marginTop: "6px" }}>Orders need at least 3 days&apos; notice. The next 3 days are not available on the calendar.</p>
+              {dateTooSoon && (
+                <p role="alert" style={{ color: "#b3261e", fontSize: "0.85rem", fontWeight: 600, marginTop: "6px" }}>
+                  Sorry, we need at least 3 days&apos; notice. Please choose a date on or after {new Date(`${minPickupDate}T00:00:00`).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" })}.
+                </p>
+              )}
             </div>
             <div className="form-group">
               <label htmlFor="co-time" className="form-label">Pickup Time ({timeHoursLabel})</label>
@@ -676,12 +690,14 @@ function CakeOrderForm({ onSubmit, sending, onStepChange }) {
 
           <div className="form-group">
             <label className="form-label">Cake Size</label>
+            <p style={{ fontSize: "0.85rem", color: "#6a6560", marginBottom: "var(--space-sm)" }}>Prices shown are starting prices. Non-standard sizes require 2 days&apos; notice.</p>
             <div className={styles.cakeStyleGrid}>
               {CAKE_SIZES.map((size) => (
                 <button type="button" key={size.label} className={`${styles.cakeStyleBtn} ${data.cakeSize === size.label ? styles.cakeStyleBtnActive : ""}`} onClick={() => update("cakeSize", size.label)}>
                   <strong>{size.label}</strong>
                   <br />
-                  <small>Serves {size.serves}</small>
+                  {size.price && <small>From {size.price}<br /></small>}
+                  {size.serves && <small>Serves {size.serves}</small>}
                 </button>
               ))}
             </div>

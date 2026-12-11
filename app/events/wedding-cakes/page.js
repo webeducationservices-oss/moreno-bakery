@@ -71,6 +71,46 @@ export default function WeddingCakesPage() {
         </div>
       </section>
 
+      {/* ── Tastings Teaser ───────────────────────────────── */}
+      <section className="section-warm" aria-label="Wedding cake tastings">
+        <div className="container">
+          <div className={styles.splitContent}>
+            <div className={styles.splitImage}>
+              <Image
+                src="/images/susan-reaching.webp"
+                alt="Susan Moreno with a decorated cake at the Moreno Bakery counter in Brandon, FL"
+                width={800}
+                height={600}
+                loading="lazy"
+              />
+            </div>
+            <div>
+              <p className="accent-heading" style={{ fontSize: "var(--text-xl)", marginBottom: "var(--space-sm)" }}>
+                Taste Before You Decide
+              </p>
+              <h2>Wedding Cake Tastings: Five Flavors for $25</h2>
+              <p>
+                Sit down with Susan, try five flavors from our cake, filling, and
+                icing menu, and talk through which combinations fit your wedding
+                menu. To book, call <a href="tel:8136890320">813.689.0320</a>.
+              </p>
+              <p style={{ marginTop: "var(--space-md)" }}>
+                Short on time? Order tasting cupcakes by phone, pick them up in
+                store, and see what you like at home.
+              </p>
+              <div style={{ display: "flex", flexWrap: "wrap", gap: "var(--space-sm)", marginTop: "var(--space-lg)" }}>
+                <Link href="/events/wedding-cakes/tastings" className="btn btn-primary">
+                  See Tasting Details
+                </Link>
+                <a href="tel:8136890320" className="btn btn-secondary">
+                  Call to Book
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ── Intro ─────────────────────────────────────────── */}
       <section className={styles.intro}>
         <div className={styles.introInner}>
@@ -121,6 +161,43 @@ export default function WeddingCakesPage() {
         </div>
       </section>
 
+      {/* ── Wedding Cake Pricing ──────────────────────────── */}
+      <section id="wedding-cake-pricing" className="section-warm" aria-label="Wedding cake pricing" style={{ scrollMarginTop: "120px" }}>
+        <div className="container">
+          <h2 className="text-center">Wedding Cake Starting Prices</h2>
+          <p className="text-center text-muted" style={{ maxWidth: 640, margin: "0 auto" }}>
+            Wedding cakes are priced per serving. Final pricing depends on your
+            design, flavors, and guest count.
+          </p>
+          <ul style={{ listStyle: "none", padding: 0, maxWidth: 480, margin: "var(--space-lg) auto 0", display: "grid", gap: "var(--space-sm)" }}>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Round Wedding Cakes</span><strong>Start at $5.75/serving</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Square Wedding Cakes</span><strong>Start at $7/serving</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Round Fondant Wedding Cakes</span><strong>Start at $8.50/serving</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Square Fondant Wedding Cakes</span><strong>Start at $10.25/serving</strong></li>
+          </ul>
+          <h3 className="text-center" style={{ marginTop: "var(--space-xl)" }}>Optional Add-Ons (additional cost)</h3>
+          <ul style={{ listStyle: "none", padding: 0, maxWidth: 480, margin: "var(--space-md) auto 0", display: "grid", gap: "var(--space-sm)" }}>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Edible Image</span><strong>$10 per image</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Quilt or Paint</span><strong>$25 &amp; up per tier</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Pearls</span><strong>$5 per tier</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Ribbon or Bling</span><strong>$5 per tier</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Dress Bow</span><strong>$10</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Present Bow</span><strong>$20</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Confetti Cake</span><strong>$5/layer</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Colored Cake</span><strong>$5/layer</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Small Fondant Letter</span><strong>$3/ea</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Large Fondant Letter</span><strong>$5/ea</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Large Fondant Number</span><strong>$5/ea</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>3–4&quot; Fondant Animal</span><strong>$60 &amp; up</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>5–6&quot; Fondant Animal</span><strong>$80 &amp; up</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Fondant Legos</span><strong>$3/each</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Mickey Ears</span><strong>$10</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Grad Cap &amp; Diploma</span><strong>$10</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>1/2&quot; Thick Boards</span><strong>$5 &amp; up</strong></li>
+          </ul>
+        </div>
+      </section>
+
       {/* ── Flavors & Fillings ────────────────────────────── */}
       <section className={styles.contentSection}>
         <div className="container">
@@ -147,46 +224,6 @@ export default function WeddingCakesPage() {
                 personal than a generic bakery option. The goal is a cake that
                 feels custom from the inside out.
               </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ── Tastings Teaser ───────────────────────────────── */}
-      <section className="section-warm" aria-label="Wedding cake tastings">
-        <div className="container">
-          <div className={styles.splitContent}>
-            <div className={styles.splitImage}>
-              <Image
-                src="/images/susan-reaching.webp"
-                alt="Susan Moreno with a decorated cake at the Moreno Bakery counter in Brandon, FL"
-                width={800}
-                height={600}
-                loading="lazy"
-              />
-            </div>
-            <div>
-              <p className="accent-heading" style={{ fontSize: "var(--text-xl)", marginBottom: "var(--space-sm)" }}>
-                Taste Before You Decide
-              </p>
-              <h2>Wedding Cake Tastings: Five Flavors for $25</h2>
-              <p>
-                Sit down with Susan, try five flavors from our cake, filling, and
-                icing menu, and talk through which combinations fit your wedding
-                menu. To book, call <a href="tel:8136890320">813.689.0320</a>.
-              </p>
-              <p style={{ marginTop: "var(--space-md)" }}>
-                Short on time? Order tasting cupcakes by phone, pick them up in
-                store, and see what you like at home.
-              </p>
-              <div style={{ display: "flex", flexWrap: "wrap", gap: "var(--space-sm)", marginTop: "var(--space-lg)" }}>
-                <Link href="/events/wedding-cakes/tastings" className="btn btn-primary">
-                  See Tasting Details
-                </Link>
-                <a href="tel:8136890320" className="btn btn-secondary">
-                  Call to Book
-                </a>
-              </div>
             </div>
           </div>
         </div>

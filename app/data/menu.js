@@ -100,18 +100,18 @@ export const CATERING_CATEGORIES = [
   {
     id: "catering-cakes",
     name: "Custom Cakes",
-    description: "Mix and match from 10+ cake flavors, 18 fillings, and 13 icings. Starting at $45.",
+    description: "Mix and match from 10+ cake flavors, 18 fillings, and 13 icings. Starting at $50.",
     image: "/images/food/moreno-bakery-8in-round-cake.jpg",
     items: [
-      { name: "8\" Round Cake", price: "Starting at $45", description: "Serves up to 14. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-8in-round-cake.jpg" },
+      { name: "8\" Round Cake", price: "Starting at $50", description: "Serves up to 14. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-8in-round-cake.jpg" },
       { name: "1/4 Sheet Cake", price: "Starting at $65", description: "Serves 25–30. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-quarter-sheet-cake.jpg" },
-      { name: "1/2 Sheet Cake", price: "Starting at $95", description: "Serves 60–85. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-half-sheet-cake.jpg" },
-      { name: "Full Sheet Cake", price: "Starting at $165", description: "Serves 150–200. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-full-sheet-cake.jpg" },
-      { name: "Amaretto Cake", price: "Starting at $45", description: "Vanilla cake brushed with amaretto syrup, layered with amaretto custard, frosted with amaretto buttercream, toasted almonds and chocolate ganache.", tag: "Specialty", image: "/images/food/moreno-bakery-amaretto-cake-catering.jpg" },
-      { name: "Cannoli Cake", price: "Starting at $45", description: "Vanilla cake brushed with vanilla syrup, layered with cannoli filling, frosted with vanilla buttercream.", tag: "Specialty", image: "/images/food/moreno-bakery-cannoli-cake-catering.jpg" },
-      { name: "Piña Colada Cake", price: "Starting at $45", description: "Coconut cake brushed with coconut syrup, layered with piña colada custard, frosted with rum buttercream and garnished with coconut, cherries and pineapple.", tag: "Specialty", image: "/images/food/moreno-bakery-pina-colada-cake.jpg" },
-      { name: "Mudslide Cake", price: "Starting at $45", description: "Chocolate cake brushed with Kahlua syrup, layered with Irish Cream custard, frosted with Kahlua chocolate whipped cream.", tag: "Specialty", image: "/images/food/moreno-bakery-mudslide-cake.jpg" },
-      { name: "Strawberry Shortcake", price: "Starting at $45", description: "Vanilla cake brushed with orange syrup, layered with whipped cream and fresh strawberries, frosted with whipped cream.", tag: "Specialty", image: "/images/food/moreno-bakery-strawberry-shortcake-catering.jpg" },
+      { name: "1/2 Sheet Cake", price: "Starting at $105", description: "Serves 60–85. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-half-sheet-cake.jpg" },
+      { name: "Full Sheet Cake", price: "Starting at $180", description: "Serves 150–200. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-full-sheet-cake.jpg" },
+      { name: "Amaretto Cake", price: "Starting at $50", description: "Vanilla cake brushed with amaretto syrup, layered with amaretto custard, frosted with amaretto buttercream, toasted almonds and chocolate ganache.", tag: "Specialty", image: "/images/food/moreno-bakery-amaretto-cake-catering.jpg" },
+      { name: "Cannoli Cake", price: "Starting at $50", description: "Vanilla cake brushed with vanilla syrup, layered with cannoli filling, frosted with vanilla buttercream.", tag: "Specialty", image: "/images/food/moreno-bakery-cannoli-cake-catering.jpg" },
+      { name: "Piña Colada Cake", price: "Starting at $50", description: "Coconut cake brushed with coconut syrup, layered with piña colada custard, frosted with rum buttercream and garnished with coconut, cherries and pineapple.", tag: "Specialty", image: "/images/food/moreno-bakery-pina-colada-cake.jpg" },
+      { name: "Mudslide Cake", price: "Starting at $50", description: "Chocolate cake brushed with Kahlua syrup, layered with Irish Cream custard, frosted with Kahlua chocolate whipped cream.", tag: "Specialty", image: "/images/food/moreno-bakery-mudslide-cake.jpg" },
+      { name: "Strawberry Shortcake", price: "Starting at $50", description: "Vanilla cake brushed with orange syrup, layered with whipped cream and fresh strawberries, frosted with whipped cream.", tag: "Specialty", image: "/images/food/moreno-bakery-strawberry-shortcake-catering.jpg" },
     ],
   },
 ];
@@ -155,7 +155,7 @@ export const BAKERY_CATEGORIES = [
   {
     id: "cakes",
     name: "Cakes & Cheesecakes",
-    description: "Individual slices, whole cheesecakes, and custom cakes for any occasion. Custom cakes start at $45. Please note these designs vary daily. If you would like to see our designs of the day, feel free to call the store and ask for a picture of our available cakes.",
+    description: "Individual slices, whole cheesecakes, and custom cakes for any occasion. Custom cakes start at $50. Please note these designs vary daily. If you would like to see our designs of the day, feel free to call the store and ask for a picture of our available cakes.",
     image: "/images/food/moreno-bakery-cheesecakes.jpg",
     items: [
       { name: "Individual Cheesecakes", price: "Personal $4.50/Large 8\" Plain cheesecake $35", description: "Classic New York-style cheesecake. Flavors: strawberry-topped (+$), plain, chocolate chip and guava swirl.", image: "/images/food/moreno-bakery-cheesecakes.jpg" },
@@ -184,7 +184,7 @@ export const BAKERY_CATEGORIES = [
       { name: "8\" Carrot Cake", price: "$50.00", description: "Carrot cake layered with cream cheese frosting.", image: "/images/food/moreno-bakery-8in-carrot-cake.webp" },
       { name: "8\" Cookies & Cream Cake", price: "$50.00", description: "Chocolate cake filled with and covered with Oreo buttercream.", image: "/images/food/moreno-bakery-8in-cookies-and-cream-cake.webp" },
       { name: "Short 10\" Tres Leches", description: "Vanilla sponge cake soaked in a trio of milks: condensed, evaporated, and whole milk.", image: "/images/food/moreno-bakery-tres-leches.jpg" },
-      { name: "Custom Cake", price: "8\" from $50 · 1/4 sheet $60 · 1/2 sheet $95", description: "Choose your flavor, filling, and decoration. Mix and match from chocolate, coconut, lemon, marble, sponge, vanilla, carrot, red velvet, and more. Call to order.", priceNote: "Full sheet $165 · Fresh fruit & liquor syrups extra", image: "/images/food/moreno-bakery-custom-cake.jpg" },
+      { name: "Custom Cake", price: "8\" from $50 · 1/4 sheet $65 · 1/2 sheet $105", description: "Choose your flavor, filling, and decoration. Mix and match from chocolate, coconut, lemon, marble, sponge, vanilla, carrot, red velvet, and more. Call to order.", priceNote: "Full sheet $180 · Fresh fruit & liquor syrups extra", image: "/images/food/moreno-bakery-custom-cake.jpg" },
     ],
   },
   {
