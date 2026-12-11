@@ -335,7 +335,7 @@ export const BREAKFAST_CATEGORIES = [
       { name: "Butter Tostada", price: "9\" $2.25 / 12\" $3.25", description: "Cuban bread with butter, toasted.", image: "/images/food/moreno-bakery-cheese-tostada-prev-tbxgni.jpg" },
       { name: "Cheese Tostada", price: "9\" $3.50 / 12\" $5.00", description: "Cuban bread with butter and your choice of cheese, toasted.", image: "/images/food/moreno-bakery-cheese-tostada-prev-tbxgni.jpg" },
       { name: "Meat & Cheese Tostada", price: "Sausage/Bacon $5.50 | Ham $6.50 | Croqueta $7.50", description: "9\" Cuban bread with butter and your choice of meat and cheese, toasted. Also available in 12\".", image: "/images/food/moreno-bakery-cheese-tostada.jpg" },
-      { name: "Ham Croquetas", price: "$1.25", description: "Traditional Cuban ham croquettes.", image: "/images/food/moreno-bakery-ham-croquetas.jpg" },
+      { name: "Ham Croquetas", price: "$1.50", description: "Traditional Cuban ham croquettes.", image: "/images/food/moreno-bakery-ham-croquetas.jpg" },
       { name: "Chicken Empanadas", price: "$3.65", description: "Savory chicken-filled pastry, baked golden.", image: "/images/food/moreno-bakery-chicken-empanadas.jpg" },
       { name: "Spinach Empanadas", price: "$3.65", description: "Savory spinach-filled pastry, baked golden.", tag: "Vegetarian", image: "/images/food/moreno-bakery-spinach-empanada.jpg" },
       { name: "Meat Pies", price: "$3.50", description: "Hearty seasoned beef in a flaky pastry shell.", image: "/images/food/moreno-bakery-meat-pie.jpg" },
