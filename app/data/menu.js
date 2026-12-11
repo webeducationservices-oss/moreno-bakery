@@ -179,6 +179,7 @@ export const BAKERY_CATEGORIES = [
     image: "/images/food/moreno-bakery-5in-key-lime-pie.jpg",
     items: [
       { name: "Apple Pie", price: "5\" $6.00 / 9\" $16.00", description: "Choice of Dutch, Iced, Plain, or Lattice topping (+$5).", image: "/images/food/moreno-bakery-moms-apple-square.jpg" },
+      { name: "Banana Cream Pie", price: "5\" $6.00 / 9\" $16.00", description: "Creamy banana custard with fresh banana slices in a flaky crust.", image: "/images/food/moreno-bakery-5in-banana-cream-pie.jpg" },
       { name: "Blueberry Pie", price: "5\" $6.00 / 9\" $16.00", description: "Fresh blueberry filling with choice of topping. Not regularly made in store for daily sale — special order only.", image: "/images/food/moreno-bakery-blueberry-pie.jpg" },
       { name: "Cherry Pie", price: "5\" $6.00 / 9\" $16.00", description: "Sweet cherry filling with choice of topping. Not regularly made in store for daily sale — special order only.", image: "/images/food/moreno-bakery-cherry-pie.jpg" },
       { name: "Chocolate Cream Pie", price: "5\" $6.00 / 9\" $16.00", description: "Rich chocolate cream in a flaky crust.", image: "/images/food/moreno-bakery-chocolate-cream-pie.jpg" },
