@@ -161,18 +161,6 @@ export default function GalleryPage() {
       </section>
 
       {/* ── Filter Bar ────────────────────────────────────── */}
-      <div className={styles.filterBar}>
-        {CATEGORY_NAMES.map((cat) => (
-          <button
-            key={cat}
-            type="button"
-            className={`${styles.filterBtn} ${active === cat ? styles.filterBtnActive : ""}`}
-            onClick={() => { setActive(cat); setLightbox(null); }}
-          >
-            {cat}
-          </button>
-        ))}
-      </div>
 
       {/* ── Gallery ───────────────────────────────────────── */}
       <section className={styles.gallerySection}>
