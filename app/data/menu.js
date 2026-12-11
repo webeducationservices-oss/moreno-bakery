@@ -120,7 +120,7 @@ export const BAKERY_CATEGORIES = [
   {
     id: "cupcakes",
     name: "Cupcakes",
-    description: "Handmade cupcakes in classic and creative flavors, baked fresh daily.",
+    description: "Handmade cupcakes in classic and creative flavors, baked fresh daily. Please note that these designs change seasonally and will not always be the same as shown in these pictures. For specialty cupcake orders visit our custom cupcake section on our website to place your order or call the store ",
     image: "/images/food/moreno-bakery-french-vanilla-cupcake.jpg",
     items: [
       { name: "French Vanilla Cupcake", price: "$4.50", description: "Vanilla cupcake topped with vanilla buttercream.", image: "/images/food/moreno-bakery-french-vanilla-cupcake.jpg" },
@@ -147,15 +147,15 @@ export const BAKERY_CATEGORIES = [
       { name: "Pumpkin Spice Cupcake", price: "$5.50", description: "Pumpkin cupcake topped with maple cream cheese buttercream.", tag: "Seasonal", image: "/images/food/moreno-bakery-pumpkin-spice-cupcake.jpg" },
       { name: "Bacardi Rum Cupcake", price: "$6.50", description: "Vanilla or chocolate cupcake sprayed with Bacardi syrup, filled with Bacardi custard, and decorated with Bacardi buttercream.", tag: "Seasonal", image: "/images/food/moreno-bakery-bacardi-rum-cupcake.jpg" },
       { name: "Grab-n-Go Platter", price: "$39.00", description: "13 smaller personal-size assorted cupcakes — perfect for sharing or gifting.", image: "/images/food/moreno-bakery-grab-n-go-cupcake-platter.jpg" },
-      { name: "Chocolate Bon Bon", description: "Chocolate cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake.jpg" },
-      { name: "Mocha Bon Bon", description: "Mocha cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake.jpg" },
+      { name: "Chocolate Bon Bon", description: "Chocolate cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake-prev-4o9aa9.jpg" },
+      { name: "Mocha Bon Bon", description: "Mocha cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake-prev-h96te1.jpg" },
       { name: "Almond Joy Bon Bon", description: "Almond Joy cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake.jpg" },
     ],
   },
   {
     id: "cakes",
     name: "Cakes & Cheesecakes",
-    description: "Individual slices, whole cheesecakes, and custom cakes for any occasion. Custom cakes start at $45. Please note these designs vary daily. If you would like to see our designs of the day for a specific date, feel free to call the store and ask for a picture of our available cakes.",
+    description: "Individual slices, whole cheesecakes, and custom cakes for any occasion. Custom cakes start at $45. Please note these designs vary daily. If you would like to see our designs of the day, feel free to call the store and ask for a picture of our available cakes.",
     image: "/images/food/moreno-bakery-cheesecakes.jpg",
     items: [
       { name: "Plain Cheesecake", price: "Personal $4.50 / 8\" $30", description: "Classic New York-style cheesecake.", image: "/images/food/moreno-bakery-cheesecakes.jpg" },
