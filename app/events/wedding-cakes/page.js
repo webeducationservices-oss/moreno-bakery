@@ -162,7 +162,7 @@ export default function WeddingCakesPage() {
       </section>
 
       {/* ── Wedding Cake Pricing ──────────────────────────── */}
-      <section className="section-warm" aria-label="Wedding cake pricing">
+      <section id="wedding-cake-pricing" className="section-warm" aria-label="Wedding cake pricing" style={{ scrollMarginTop: "120px" }}>
         <div className="container">
           <h2 className="text-center">Wedding Cake Starting Prices</h2>
           <p className="text-center text-muted" style={{ maxWidth: 640, margin: "0 auto" }}>
