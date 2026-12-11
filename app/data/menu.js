@@ -183,7 +183,7 @@ export const BAKERY_CATEGORIES = [
       { name: "8\" Raspberry Lemon Cake", price: "$45.00", description: "Moist lemon cake layered with raspberry compote.", image: "/images/food/moreno-bakery-8in-round-cake.jpg" },
       { name: "8\" Carrot Cake", price: "$45.00", description: "Carrot cake layered with cream cheese frosting." },
       { name: "8\" Cookies & Cream Cake", price: "$45.00", description: "Chocolate cake filled with and covered with Oreo buttercream." },
-      { name: "8\" Cookies & Cream", price: "$45.00", description: "Chocolate cake filled with and covered with Oreo buttercream.", image: "/images/food/moreno-bakery-8in-round-cake.jpg" },
+      { name: "8\" Cookies & Cream", price: "$45.00", description: "Chocolate cake filled with and covered with Oreo buttercream." },
       { name: "Short 10\" Tres Leches", description: "Vanilla sponge cake soaked in a trio of milks: condensed, evaporated, and whole milk.", image: "/images/food/moreno-bakery-tres-leches.jpg" },
       { name: "Custom Cake", price: "8\" from $45 · 1/4 sheet $60 · 1/2 sheet $95", description: "Choose your flavor, filling, and decoration. Mix and match from chocolate, coconut, lemon, marble, sponge, vanilla, carrot, red velvet, and more. Call to order.", priceNote: "Full sheet $165 · Fresh fruit & liquor syrups extra", image: "/images/food/moreno-bakery-custom-cake.jpg" },
     ],
