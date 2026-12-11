@@ -231,7 +231,7 @@ export const BAKERY_CATEGORIES = [
       { name: "Sesame Cookies (Jujulena)", price: "Half lb $7.00", description: "Traditional Cuban sesame seed cookies with a satisfying crunch.", image: "/images/food/moreno-bakery-sesame-cookies-jujulena-half-lb.jpg" },
       { name: "Macaroons", price: "Half lb $7.00", description: "Chewy coconut macaroons, golden-toasted on the outside.", image: "/images/food/moreno-bakery-macaroons-half-lb.jpg" },
       { name: "Torticas de Moron", price: "$3.00", description: "Traditional Cuban shortbread cookies from Moron, Cuba.", image: "/images/food/moreno-bakery-torticas-de-moron.jpg" },
-      { name: "Iced Specialty Shaped Cookies", price: "$3.30", description: "Fun-shaped sugar cookies with colorful royal icing.", image: "/images/food/moreno-bakery-iced-specialty-shaped-cookies.jpg" },
+      { name: "Iced Specialty Shaped Cookies", price: "$3.50", description: "Fun-shaped sugar cookies with colorful royal icing.", image: "/images/food/moreno-bakery-iced-specialty-shaped-cookies.jpg" },
       { name: "Custom Iced Cookies", price: "$4.25 and up", description: "Decorated to your theme and occasion.", image: "/images/food/moreno-bakery-custom-iced-cookies.jpg" },
       { name: "Chocolate Chip Sandwich Cookie", price: "$1.75", description: "Two chocolate chip cookies sandwiched with buttercream filling.", image: "/images/food/moreno-bakery-chocolate-chip-sandwich-cookies.jpg" },
       { name: "Brownie Whoopie Pies", price: "$6.00", description: "Two fudgy brownie rounds with a creamy filling.", image: "/images/food/moreno-bakery-brownie-whoopie-pie.jpg" },
