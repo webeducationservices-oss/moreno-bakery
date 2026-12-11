@@ -258,7 +258,7 @@ export const BAKERY_CATEGORIES = [
       { name: "Sticky Buns", price: "$3.50", description: "Warm caramel-topped buns with pecans and cinnamon.", image: "/images/food/moreno-bakery-sticky-buns.jpg" },
       { name: "Crumb Cake", price: "$3.30", description: "Buttery cake topped with a generous layer of crumb topping. Flavors: chocolate, blueberry, glazed, and powdered sugar.", image: "/images/food/moreno-bakery-russian-coffee-cake.jpg" },
       { name: "Elephant Ears (Palmiers)", price: "$2.85", description: "Crispy, caramelized puff pastry shaped like a palm leaf.", image: "/images/food/moreno-bakery-elephant-ears-palmiers.jpg" },
-      { name: "Chocolate Dipped Elephant Ears", price: "$2.65", description: "Our classic palmier dipped in rich chocolate.", image: "/images/food/moreno-bakery-chocolate-dipped-elephant-ears.jpg" },
+      { name: "Chocolate Dipped Elephant Ears", price: "$2.85", description: "Our classic palmier dipped in rich chocolate.", image: "/images/food/moreno-bakery-chocolate-dipped-elephant-ears.jpg" },
       { name: "Vanilla Gooey Butter Cake", price: "$3.50", description: "St. Louis-style cake with a rich, gooey custard center.", image: "/images/food/moreno-bakery-gooey-butter-cake.jpg" },
       { name: "Guava Gooey Butter Cake", price: "$3.50", description: "Our gooey butter cake swirled with sweet guava paste.", image: "/images/food/moreno-bakery-guava-gooey-butter-cake.jpg" },
       { name: "Lemon Gooey Butter Cake", price: "$3.50", description: "Bright lemon twist on our classic gooey butter cake.", image: "/images/food/moreno-bakery-lemon-gooey-butter-cake.jpg" },
