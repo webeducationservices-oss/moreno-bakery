@@ -176,7 +176,7 @@ export const BAKERY_CATEGORIES = [
       { name: "8\" Chocolate Mousse Cake", price: "$45.00", description: "Chocolate sponge cake layered with creamy chocolate mousse.", image: "/images/food/moreno-bakery-8in-round-cake-prev-m9mttw.jpg" },
       { name: "8\" Dulce de Leche Cake", price: "$45.00", description: "Smooth and creamy dulce de leche cake.", image: "/images/food/moreno-bakery-8in-round-cake-prev-hhvtxf.jpg" },
       { name: "8\" Red Velvet Cake", price: "$45.00", description: "Three layers of red velvet cake filled and topped with cream cheese frosting.", image: "/images/food/moreno-bakery-8in-round-cake-prev-51l2za.jpg" },
-      { name: "8\" Nutella Cake", price: "$45.00", description: "Rich Nutella layers with a smooth cream frosting.", image: "/images/food/moreno-bakery-8in-round-cake.jpg" },
+      { name: "8\" Nutella Cake", price: "$45.00", description: "Rich Nutella layers with a smooth cream frosting.", image: "/images/food/moreno-bakery-8in-nutella-cake.webp" },
       { name: "8\" Cannoli Cake", price: "$45.00", description: "White cake filled with creamy cannoli cheese and topped with signature icing.", image: "/images/food/moreno-bakery-cannoli-cake-catering.jpg" },
       { name: "8\" Piña Colada Cake", price: "$45.00", description: "Piña colada cake infused with rum, pineapple, and coconut.", image: "/images/food/moreno-bakery-pina-colada-cake.jpg" },
       { name: "8\" Peanut Butter Cake", price: "$45.00", description: "Layers of cake filled and frosted with peanut butter buttercream.", image: "/images/food/moreno-bakery-8in-round-cake-prev-zvsmpr.jpg" },
