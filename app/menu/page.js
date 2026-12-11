@@ -173,6 +173,40 @@ export default function MenuPage() {
           </div>
 
           <h3 style={{ marginBottom: "var(--space-md)", marginTop: "var(--space-3xl)" }}>
+            🍳 Breakfast
+          </h3>
+          <div className={styles.categoryGrid}>
+            {BREAKFAST_CATEGORIES.map((cat) => (
+              <Link
+                key={cat.id}
+                href={`/menu/breakfast#${cat.id}`}
+                className={styles.categoryCard}
+              >
+                <Image
+                  src={cat.image}
+                  alt={cat.name}
+                  width={560}
+                  height={350}
+                  className={styles.categoryCardImage}
+                  loading="lazy"
+                />
+                <div className={styles.categoryCardBody}>
+                  <h3>
+                    {cat.name}
+                    <span className={styles.itemCount}>
+                      {cat.items.length}
+                    </span>
+                  </h3>
+                  <p>{cat.description}</p>
+                  <span className={styles.categoryCardCta}>
+                    View All <span aria-hidden="true">→</span>
+                  </span>
+                </div>
+              </Link>
+            ))}
+          </div>
+
+          <h3 style={{ marginBottom: "var(--space-md)", marginTop: "var(--space-3xl)" }}>
             🍽️ Food & Kitchen
           </h3>
           <div className={styles.categoryGrid}>
