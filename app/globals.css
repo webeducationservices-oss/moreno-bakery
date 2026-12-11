@@ -355,6 +355,24 @@ p:last-child { margin-bottom: 0; }
   background-color: var(--color-white);
 }
 
+/* Keep date/time boxes the same size as other fields (iPhone Safari renders them oversized) */
+input.form-input[type="date"],
+input.form-input[type="time"] {
+  -webkit-appearance: none;
+  appearance: none;
+  display: block;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 3rem;
+  line-height: 1.4;
+  text-align: left;
+}
+
+input.form-input[type="date"]::-webkit-date-and-time-value {
+  text-align: left;
+  min-height: 1.4em;
+}
+
 .form-input:focus {
   outline: none;
   border-color: var(--color-primary);
