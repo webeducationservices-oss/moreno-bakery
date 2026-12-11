@@ -348,6 +348,17 @@ export const BREAKFAST_CATEGORIES = [
       { name: "Crumb Cake", price: "$3.30", description: "Buttery cake topped with a generous layer of crumb topping. Flavors: chocolate, blueberry, glazed, and powdered sugar.", image: "/images/food/moreno-bakery-russian-coffee-cake.jpg" },
     ],
   },
+  {
+    id: "coffee",
+    name: "Coffee",
+    description: "Cuban espresso, coffee drinks, and hot chocolate.",
+    items: [
+      { name: "Espresso", price: "$4.30", description: "One shot of cuban espresso" },
+      { name: "Hot Chocolate", price: "$5.60", description: "Comes in 12oz. or 16oz. serving (Does not contain any coffee)" },
+      { name: "Americano", price: "$4.30", description: "American style black coffee with espresso." },
+      { name: "Cortadito", price: "$5.00", description: "One shot of espresso and milk *Mini version of a cafe con leche*" },
+    ],
+  },
 ];
 
 export const FOOD_CATEGORIES = [
