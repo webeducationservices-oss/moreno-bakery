@@ -193,7 +193,7 @@ export default function WeddingCakesPage() {
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Fondant Legos</span><strong>$3/each</strong></li>
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Mickey Ears</span><strong>$10</strong></li>
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Grad Cap &amp; Diploma</span><strong>$10</strong></li>
-            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>1/2&quot; Thick Boards</span><strong>$5 &amp; up</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span><b><u>These add ons can also be used for our regular custom cakes </u></b></span></li>
           </ul>
         </div>
       </section>
