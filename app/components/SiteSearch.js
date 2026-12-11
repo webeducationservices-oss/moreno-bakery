@@ -4,6 +4,7 @@ import { useMemo, useState, useRef, useEffect } from "react";
 import Link from "next/link";
 import {
   BAKERY_CATEGORIES,
+  BREAKFAST_CATEGORIES,
   FOOD_CATEGORIES,
   CATERING_CATEGORIES,
 } from "../data/menu";
