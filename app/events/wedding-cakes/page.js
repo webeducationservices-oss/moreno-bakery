@@ -121,6 +121,22 @@ export default function WeddingCakesPage() {
         </div>
       </section>
 
+      {/* ── Wedding Cake Pricing ──────────────────────────── */}
+      <section className="section-warm" aria-label="Wedding cake pricing">
+        <div className="container">
+          <h2 className="text-center">Wedding Cake Starting Prices</h2>
+          <p className="text-center text-muted" style={{ maxWidth: 640, margin: "0 auto" }}>
+            Wedding cakes are priced per serving. Final pricing depends on your
+            design, flavors, and guest count.
+          </p>
+          <ul style={{ listStyle: "none", padding: 0, maxWidth: 480, margin: "var(--space-lg) auto 0", display: "grid", gap: "var(--space-sm)" }}>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Round Wedding Cakes</span><strong>Start at $5.75/serving</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Round Fondant Wedding Cakes</span><strong>Start at $8.50/serving</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Square Fondant Wedding Cakes</span><strong>Start at $10.25/serving</strong></li>
+          </ul>
+        </div>
+      </section>
+
       {/* ── Flavors & Fillings ────────────────────────────── */}
       <section className={styles.contentSection}>
         <div className="container">
