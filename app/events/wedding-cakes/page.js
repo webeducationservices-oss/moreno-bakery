@@ -175,6 +175,26 @@ export default function WeddingCakesPage() {
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Round Fondant Wedding Cakes</span><strong>Start at $8.50/serving</strong></li>
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Square Fondant Wedding Cakes</span><strong>Start at $10.25/serving</strong></li>
           </ul>
+          <h3 className="text-center" style={{ marginTop: "var(--space-xl)" }}>Optional Add-Ons (additional cost)</h3>
+          <ul style={{ listStyle: "none", padding: 0, maxWidth: 480, margin: "var(--space-md) auto 0", display: "grid", gap: "var(--space-sm)" }}>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Edible Image</span><strong>$10 per image</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Quilt or Paint</span><strong>$25 &amp; up per tier</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Pearls</span><strong>$5 per tier</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Ribbon or Bling</span><strong>$5 per tier</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Dress Bow</span><strong>$10</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Present Bow</span><strong>$20</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Confetti Cake</span><strong>$5/layer</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Colored Cake</span><strong>$5/layer</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Small Fondant Letter</span><strong>$3/ea</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Large Fondant Letter</span><strong>$5/ea</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Large Fondant Number</span><strong>$5/ea</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>3–4&quot; Fondant Animal</span><strong>$60 &amp; up</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>5–6&quot; Fondant Animal</span><strong>$80 &amp; up</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Fondant Legos</span><strong>$3/each</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Mickey Ears</span><strong>$10</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Grad Cap &amp; Diploma</span><strong>$10</strong></li>
+            <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>1/2&quot; Thick Boards</span><strong>$5 &amp; up</strong></li>
+          </ul>
         </div>
       </section>
 
