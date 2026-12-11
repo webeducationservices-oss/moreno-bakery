@@ -39,7 +39,7 @@ export default function BreakfastMenuPage() {
       {/* ── Hero ──────────────────────────────────────────── */}
       <section className={styles.menuHero}>
         <div className="container">
-          <h1>Breakfast Menu</h1>
+          <h1>Breakfast &amp; Coffee</h1>
           <p className={styles.menuHeroSub}>
             {totalItems}+ morning favorites — breakfast sandwiches, bowls,
             tostadas, empanadas, and fresh pastries.
