@@ -179,7 +179,7 @@ export const BAKERY_CATEGORIES = [
       { name: "8\" Nutella Cake", price: "$45.00", description: "Rich Nutella layers with a smooth cream frosting.", image: "/images/food/moreno-bakery-8in-round-cake.jpg" },
       { name: "8\" Cannoli Cake", price: "$45.00", description: "White cake filled with creamy cannoli cheese and topped with signature icing.", image: "/images/food/moreno-bakery-cannoli-cake-catering.jpg" },
       { name: "8\" Piña Colada Cake", price: "$45.00", description: "Piña colada cake infused with rum, pineapple, and coconut.", image: "/images/food/moreno-bakery-pina-colada-cake.jpg" },
-      { name: "8\" Peanut Butter Cake", price: "$45.00", description: "Layers of cake filled and frosted with peanut butter buttercream.", image: "/images/food/moreno-bakery-8in-round-cake.jpg" },
+      { name: "8\" Peanut Butter Cake", price: "$45.00", description: "Layers of cake filled and frosted with peanut butter buttercream.", image: "/images/food/moreno-bakery-8in-round-cake-prev-zvsmpr.jpg" },
       { name: "8\" Raspberry Lemon Cake", price: "$45.00", description: "Moist lemon cake layered with raspberry compote.", image: "/images/food/moreno-bakery-8in-round-cake.jpg" },
       { name: "8\" Carrot Cake", price: "$45.00", description: "Carrot cake layered with cream cheese frosting.", image: "/images/food/moreno-bakery-8in-round-cake.jpg" },
       { name: "8\" Cookies & Cream Cake", price: "$45.00", description: "Chocolate cake filled with and covered with Oreo buttercream.", image: "/images/food/moreno-bakery-8in-round-cake.jpg" },
