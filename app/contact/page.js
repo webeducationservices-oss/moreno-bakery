@@ -615,7 +615,12 @@ function CakeOrderForm({ onSubmit, sending, onStepChange }) {
             <div className="form-group">
               <label htmlFor="co-date" className="form-label">Pickup / Delivery Date</label>
               <input type="date" id="co-date" className="form-input" required min={minPickupDate} value={data.pickupDate} onChange={(e) => setData((prev) => ({ ...prev, pickupDate: e.target.value, pickupTime: "" }))} />
-              <p style={{ fontSize: "0.85rem", color: "#6a6560", marginTop: "6px" }}>Orders need at least 3 days&apos; notice.</p>
+              <p style={{ fontSize: "0.85rem", color: "#6a6560", marginTop: "6px" }}>Orders need at least 3 days&apos; notice. The next 3 days are not available on the calendar.</p>
+              {dateTooSoon && (
+                <p role="alert" style={{ color: "#b3261e", fontSize: "0.85rem", fontWeight: 600, marginTop: "6px" }}>
+                  Sorry, we need at least 3 days&apos; notice. Please choose a date on or after {new Date(`${minPickupDate}T00:00:00`).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" })}.
+                </p>
+              )}
             </div>
             <div className="form-group">
               <label htmlFor="co-time" className="form-label">Pickup Time ({timeHoursLabel})</label>
