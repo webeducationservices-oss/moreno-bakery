@@ -111,7 +111,7 @@ export const CATERING_CATEGORIES = [
       { name: "Cannoli Cake", price: "Starting at $50", description: "Vanilla cake brushed with vanilla syrup, layered with cannoli filling, frosted with vanilla buttercream.", tag: "Specialty", image: "/images/food/moreno-bakery-cannoli-cake-catering.jpg" },
       { name: "Piña Colada Cake", price: "Starting at $50", description: "Coconut cake brushed with coconut syrup, layered with piña colada custard, frosted with rum buttercream and garnished with coconut, cherries and pineapple.", tag: "Specialty", image: "/images/food/moreno-bakery-pina-colada-cake.jpg" },
       { name: "Mudslide Cake", price: "Starting at $50", description: "Chocolate cake brushed with Kahlua syrup, layered with Irish Cream custard, frosted with Kahlua chocolate whipped cream.", tag: "Specialty", image: "/images/food/moreno-bakery-mudslide-cake.jpg" },
-      { name: "Strawberry Shortcake", price: "Starting at $45", description: "Vanilla cake brushed with orange syrup, layered with whipped cream and fresh strawberries, frosted with whipped cream.", tag: "Specialty", image: "/images/food/moreno-bakery-strawberry-shortcake-catering.jpg" },
+      { name: "Strawberry Shortcake", price: "Starting at $50", description: "Vanilla cake brushed with orange syrup, layered with whipped cream and fresh strawberries, frosted with whipped cream.", tag: "Specialty", image: "/images/food/moreno-bakery-strawberry-shortcake-catering.jpg" },
     ],
   },
 ];
