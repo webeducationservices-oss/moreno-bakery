@@ -105,7 +105,7 @@ export const CATERING_CATEGORIES = [
     items: [
       { name: "8\" Round Cake", price: "Starting at $50", description: "Serves up to 14. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-8in-round-cake.jpg" },
       { name: "1/4 Sheet Cake", price: "Starting at $65", description: "Serves 25–30. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-quarter-sheet-cake.jpg" },
-      { name: "1/2 Sheet Cake", price: "Starting at $95", description: "Serves 60–85. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-half-sheet-cake.jpg" },
+      { name: "1/2 Sheet Cake", price: "Starting at $105", description: "Serves 60–85. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-half-sheet-cake.jpg" },
       { name: "Full Sheet Cake", price: "Starting at $165", description: "Serves 150–200. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-full-sheet-cake.jpg" },
       { name: "Amaretto Cake", price: "Starting at $45", description: "Vanilla cake brushed with amaretto syrup, layered with amaretto custard, frosted with amaretto buttercream, toasted almonds and chocolate ganache.", tag: "Specialty", image: "/images/food/moreno-bakery-amaretto-cake-catering.jpg" },
       { name: "Cannoli Cake", price: "Starting at $45", description: "Vanilla cake brushed with vanilla syrup, layered with cannoli filling, frosted with vanilla buttercream.", tag: "Specialty", image: "/images/food/moreno-bakery-cannoli-cake-catering.jpg" },
