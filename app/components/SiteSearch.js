@@ -4,6 +4,7 @@ import { useMemo, useState, useRef, useEffect } from "react";
 import Link from "next/link";
 import {
   BAKERY_CATEGORIES,
+  BREAKFAST_CATEGORIES,
   FOOD_CATEGORIES,
   CATERING_CATEGORIES,
 } from "../data/menu";
@@ -30,6 +31,7 @@ function buildIndex() {
     });
   };
   add(BAKERY_CATEGORIES, "Bakery Menu", "/menu/bakery");
+  add(BREAKFAST_CATEGORIES, "Breakfast Menu", "/menu/breakfast");
   add(FOOD_CATEGORIES, "Food Menu", "/menu/food");
   add(CATERING_CATEGORIES, "Catering Menu", "/menu/catering");
   return rows;
@@ -46,6 +48,7 @@ function buildCategoryGroups() {
   });
   return [
     group(BAKERY_CATEGORIES, "Bakery Menu", "/menu/bakery"),
+    group(BREAKFAST_CATEGORIES, "Breakfast Menu", "/menu/breakfast"),
     group(FOOD_CATEGORIES, "Food Menu", "/menu/food"),
     group(CATERING_CATEGORIES, "Catering Menu", "/menu/catering"),
   ];

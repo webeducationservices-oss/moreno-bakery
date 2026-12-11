@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { BAKERY_CATEGORIES, FOOD_CATEGORIES, CATERING_CATEGORIES } from "../data/menu";
+import { BAKERY_CATEGORIES, BREAKFAST_CATEGORIES, FOOD_CATEGORIES, CATERING_CATEGORIES } from "../data/menu";
 import styles from "./menu.module.css";
 
 export const metadata = {
@@ -22,6 +22,14 @@ const MENU_SECTIONS = [
     description:
       "Cupcakes, cakes, pies, cookies, pastries, brownies, and fresh-baked Cuban breads — handmade daily.",
     count: BAKERY_CATEGORIES.reduce((sum, c) => sum + c.items.length, 0),
+  },
+  {
+    title: "Breakfast",
+    href: "/menu/breakfast",
+    image: "/images/food/moreno-bakery-breakfast-egg-sandwich.jpg",
+    description:
+      "Breakfast egg sandwiches, breakfast bowls, tostadas, empanadas, and fresh pastries — served until we sell out.",
+    count: BREAKFAST_CATEGORIES.reduce((sum, c) => sum + c.items.length, 0),
   },
   {
     title: "Food & Kitchen",
@@ -138,6 +146,40 @@ export default function MenuPage() {
               <Link
                 key={cat.id}
                 href={`/menu/bakery#${cat.id}`}
+                className={styles.categoryCard}
+              >
+                <Image
+                  src={cat.image}
+                  alt={cat.name}
+                  width={560}
+                  height={350}
+                  className={styles.categoryCardImage}
+                  loading="lazy"
+                />
+                <div className={styles.categoryCardBody}>
+                  <h3>
+                    {cat.name}
+                    <span className={styles.itemCount}>
+                      {cat.items.length}
+                    </span>
+                  </h3>
+                  <p>{cat.description}</p>
+                  <span className={styles.categoryCardCta}>
+                    View All <span aria-hidden="true">→</span>
+                  </span>
+                </div>
+              </Link>
+            ))}
+          </div>
+
+          <h3 style={{ marginBottom: "var(--space-md)", marginTop: "var(--space-3xl)" }}>
+            🍳 Breakfast
+          </h3>
+          <div className={styles.categoryGrid}>
+            {BREAKFAST_CATEGORIES.map((cat) => (
+              <Link
+                key={cat.id}
+                href={`/menu/breakfast#${cat.id}`}
                 className={styles.categoryCard}
               >
                 <Image
