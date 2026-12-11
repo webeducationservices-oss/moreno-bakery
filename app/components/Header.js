@@ -26,6 +26,7 @@ const NAV_ITEMS = [
     href: "/events/wedding-cakes",
     children: [
       { label: "Wedding Cakes", href: "/events/wedding-cakes" },
+      { label: "Wedding Cake Pricing", href: "/events/wedding-cakes#wedding-cake-pricing" },
       { label: "Wedding Cake Inquiry", href: "/contact?form=wedding-cake" },
     ],
   },
