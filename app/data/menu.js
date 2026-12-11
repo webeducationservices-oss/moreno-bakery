@@ -220,7 +220,7 @@ export const BAKERY_CATEGORIES = [
       { name: "Oatmeal Raisin Walnut Cookies", price: "$3.00", description: "Hearty oats with plump raisins and toasted walnuts.", image: "/images/food/moreno-bakery-oatmeal-raisin-walnut-cookies.jpg" },
       { name: "Gingerbread Cookie", price: "Small $2.00 / Large $3.50", description: "Spiced gingerbread with warm cinnamon and molasses flavor.", image: "/images/food/moreno-bakery-gingerbread-cookie.jpg" },
       { name: "Chinese Marble Cookie", price: "$3.00", description: "Vanilla and chocolate dough swirled together in a buttery shortbread.", image: "/images/food/moreno-bakery-chinese-marble-cookie.jpg" },
-      { name: "Sprinkle Cookie", price: "$3.00", description: "Buttery sugar cookie coated in colorful rainbow sprinkles.", image: "/images/food/moreno-bakery-sprinkle-cookie.jpg" },
+      { name: "Sprinkle Cookie", price: "$2.00", description: "Buttery sugar cookie coated in colorful rainbow sprinkles.", image: "/images/food/moreno-bakery-sprinkle-cookie.jpg" },
       { name: "Brownie Cookies", price: "$3.00", description: "Fudgy chocolate brownie baked in cookie form — rich and chewy.", image: "/images/food/moreno-bakery-brownie-cookie.jpg" },
       { name: "Butter Spritz", price: "Half lb $7.00", description: "Delicate pressed butter cookies in assorted shapes.", image: "/images/food/moreno-bakery-butter-spritz-cookies.jpg" },
       { name: "Hamantashen", price: "$3.00", description: "Apricot, Cherry, or Guava filling.", image: "/images/food/moreno-bakery-hamantaschen.jpg" },
