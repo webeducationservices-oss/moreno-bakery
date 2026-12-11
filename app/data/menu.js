@@ -239,7 +239,7 @@ export const BAKERY_CATEGORIES = [
       { name: "Cinnamon Roll", price: "$3.00", description: "Soft, swirled dough with cinnamon sugar and sweet glaze.", image: "/images/food/moreno-bakery-cinnamon-roll.jpg" },
       { name: "Cinnamon Sticks", price: "$2.50", description: "Flaky pastry sticks dusted with cinnamon sugar.", image: "/images/food/moreno-bakery-cinnamon-sticks.jpg" },
       { name: "Sticky Buns", price: "$3.50", description: "Warm caramel-topped buns with pecans and cinnamon.", image: "/images/food/moreno-bakery-sticky-buns.jpg" },
-      { name: "Crumb Cake", price: "$3.30", description: "Buttery cake topped with a generous layer of crumb topping.", image: "/images/food/moreno-bakery-russian-coffee-cake.jpg" },
+      { name: "Crumb Cake", price: "$3.30", description: "Buttery cake topped with a generous layer of crumb topping. Flavors: chocolate, blueberry, glazed, and powdered sugar.", image: "/images/food/moreno-bakery-russian-coffee-cake.jpg" },
       { name: "Elephant Ears (Palmiers)", price: "$2.65", description: "Crispy, caramelized puff pastry shaped like a palm leaf.", image: "/images/food/moreno-bakery-elephant-ears-palmiers.jpg" },
       { name: "Chocolate Dipped Elephant Ears", price: "$2.65", description: "Our classic palmier dipped in rich chocolate.", image: "/images/food/moreno-bakery-chocolate-dipped-elephant-ears.jpg" },
       { name: "Vanilla Gooey Butter Cake", price: "$3.50", description: "St. Louis-style cake with a rich, gooey custard center.", image: "/images/food/moreno-bakery-gooey-butter-cake.jpg" },
@@ -324,7 +324,7 @@ export const BAKERY_CATEGORIES = [
       { name: "Danish", price: "$3.00", description: "Blueberry, Cheese, Cherry, or Guava & Cheese.", image: "/images/food/moreno-bakery-breakfast-danish.jpg" },
       { name: "Turnovers", price: "$2.65–$2.90", description: "Apple, Cherry, Guava, Quesitos, or Guava & Cheese.", image: "/images/food/moreno-bakery-breakfast-turnovers.jpg" },
       { name: "Sticky Buns", price: "$3.50", description: "Warm caramel-topped buns with pecans and cinnamon.", image: "/images/food/moreno-bakery-sticky-buns.jpg" },
-      { name: "Crumb Cake", price: "$3.30", description: "Buttery cake topped with a generous layer of crumb topping.", image: "/images/food/moreno-bakery-russian-coffee-cake.jpg" },
+      { name: "Crumb Cake", price: "$3.30", description: "Buttery cake topped with a generous layer of crumb topping. Flavors: chocolate, blueberry, glazed, and powdered sugar.", image: "/images/food/moreno-bakery-russian-coffee-cake.jpg" },
     ],
   },
 ];
