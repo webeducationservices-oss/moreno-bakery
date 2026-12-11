@@ -367,7 +367,7 @@ export const FOOD_CATEGORIES = [
           { name: "Chicken Salad Sandwich", size: '9"', price: "$11.00", description: "House-made chicken salad on your choice of bread with cheese, lettuce and tomato.", priceNote: '12" double meat +$5', image: "/images/food/moreno-bakery-chicken-salad-sandwich.jpg" },
           { name: "Italian BLT", size: '9"', price: "$11.00", description: "Applewood smoked bacon, pesto mayonnaise, provolone cheese, romaine lettuce and sliced tomatoes.", priceNote: '12" double meat +$5', image: "/images/food/moreno-bakery-italian-blt.jpg" },
           { name: "Meatball Sandwich", price: "$11.00", description: "House-made meatballs with provolone and marinara sauce.", image: "/images/food/moreno-bakery-meatball-sandwich.jpg" },
-          { name: "Pastrami Sandwich", price: "$11.00", description: "Pastrami with spicy mustard sauce, Swiss cheese.", image: "/images/food/moreno-bakery-pastrami-sandwich.jpg" },
+          { name: "Pastrami Sandwich", price: "$13.00", description: "Pastrami with spicy mustard sauce, Swiss cheese.", image: "/images/food/moreno-bakery-pastrami-sandwich.jpg" },
           { name: "Chicken Parmesan Sandwich", price: "$11.00", description: "Breaded chicken filet with provolone and marinara sauce on Tampa Cuban bread.", image: "/images/food/moreno-bakery-chicken-parmesan-sandwich.jpg" },
           { name: "Fish Po'boy", price: "$12.50", description: "Fried fish with tartar sauce, lettuce, tomato and your choice of cheese.", image: "/images/food/moreno-bakery-shrimp-po-boy-sandwich.jpg" },
           { name: "Shrimp Po'boy", price: "$15.00", description: "Fried shrimp with remoulade, lettuce and tomato.", image: "/images/food/moreno-bakery-shrimp-poboy.jpg" },
