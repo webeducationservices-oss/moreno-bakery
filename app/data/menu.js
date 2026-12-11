@@ -103,7 +103,7 @@ export const CATERING_CATEGORIES = [
     description: "Mix and match from 10+ cake flavors, 18 fillings, and 13 icings. Starting at $45.",
     image: "/images/food/moreno-bakery-8in-round-cake.jpg",
     items: [
-      { name: "8\" Round Cake", price: "Starting at $45", description: "Serves up to 14. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-8in-round-cake.jpg" },
+      { name: "8\" Round Cake", price: "Starting at $50", description: "Serves up to 14. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-8in-round-cake.jpg" },
       { name: "1/4 Sheet Cake", price: "Starting at $65", description: "Serves 25–30. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-quarter-sheet-cake.jpg" },
       { name: "1/2 Sheet Cake", price: "Starting at $95", description: "Serves 60–85. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-half-sheet-cake.jpg" },
       { name: "Full Sheet Cake", price: "Starting at $165", description: "Serves 150–200. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-full-sheet-cake.jpg" },
