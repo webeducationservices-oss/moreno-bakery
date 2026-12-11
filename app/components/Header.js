@@ -12,8 +12,8 @@ const NAV_ITEMS = [
     label: "Menu",
     href: "/menu",
     children: [
-      { label: "Bakery Menu", href: "/menu/bakery" },
       { label: "Breakfast Menu", href: "/menu/breakfast" },
+      { label: "Bakery Menu", href: "/menu/bakery" },
       { label: "Food Menu", href: "/menu/food" },
       { label: "Catering Menu", href: "/menu/catering" },
       { label: "Order a Custom Cake", href: "/contact?form=cake-order" },
