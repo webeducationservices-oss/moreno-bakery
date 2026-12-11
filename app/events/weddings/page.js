@@ -133,8 +133,8 @@ export default function WeddingsPage() {
               Marry Me Tampa Bay
             </a>
             <span style={{ margin: "0 8px", opacity: 0.5 }}>·</span>
-            <Link href="/stories/marry-me-tampa-bay-black-and-white-wedding">
-              See the black &amp; white wedding at Hotel Flor →
+            <Link href="/stories">
+              See our three featured weddings →
             </Link>
           </p>
         </div>
