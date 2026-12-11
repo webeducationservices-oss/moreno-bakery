@@ -48,6 +48,7 @@ function buildCategoryGroups() {
   });
   return [
     group(BAKERY_CATEGORIES, "Bakery Menu", "/menu/bakery"),
+    group(BREAKFAST_CATEGORIES, "Breakfast Menu", "/menu/breakfast"),
     group(FOOD_CATEGORIES, "Food Menu", "/menu/food"),
     group(CATERING_CATEGORIES, "Catering Menu", "/menu/catering"),
   ];
