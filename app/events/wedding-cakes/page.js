@@ -175,7 +175,7 @@ export default function WeddingCakesPage() {
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Round Fondant Wedding Cakes</span><strong>Start at $8.50/serving</strong></li>
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Square Fondant Wedding Cakes</span><strong>Start at $10.25/serving</strong></li>
           </ul>
-          <h3 className="text-center" style={{ marginTop: "var(--space-xl)" }}>Optional Add-Ons (additional cost) Miscellaneous </h3>
+          <h3 className="text-center" style={{ marginTop: "var(--space-xl)" }}>Optional Add-Ons (additional cost) Miscellaneous <div>For info about all other possible add-ons contact us (813)689-0320</div></h3>
           <ul style={{ listStyle: "none", padding: 0, maxWidth: 480, margin: "var(--space-md) auto 0", display: "grid", gap: "var(--space-sm)" }}>
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Edible Image</span><strong>$10 per image</strong></li>
             <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Quilt or Paint</span><strong>$25 &amp; up per tier</strong></li>
