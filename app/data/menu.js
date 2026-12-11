@@ -149,7 +149,7 @@ export const BAKERY_CATEGORIES = [
       { name: "Grab-n-Go Platter", price: "$39.00", description: "13 smaller personal-size assorted cupcakes — perfect for sharing or gifting.", image: "/images/food/moreno-bakery-grab-n-go-cupcake-platter.jpg" },
       { name: "Chocolate Bon Bon", price: "$4.50", description: "Chocolate cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake-prev-4o9aa9.jpg" },
       { name: "Mocha Bon Bon", price: "$4.50", description: "Mocha cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake-prev-h96te1.jpg" },
-      { name: "Almond Joy Bon Bon", description: "Almond Joy cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake.jpg" },
+      { name: "Almond Joy Bon Bon", price: "$4.50", description: "Almond Joy cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake.jpg" },
     ],
   },
   {
