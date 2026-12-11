@@ -53,10 +53,31 @@ export default function BreakfastMenuPage() {
           <nav className={styles.breadcrumbs} aria-label="Breadcrumb">
             <Link href="/menu">Menu</Link>
             <span className={styles.breadcrumbSep} aria-hidden="true">›</span>
-            <span className={styles.breadcrumbCurrent}>Breakfast</span>
+            <span className={styles.breadcrumbCurrent}>Breakfast &amp; Coffee</span>
           </nav>
         </div>
       </div>
+
+      {/* ── Sticky Category Nav ───────────────────────────── */}
+      <nav className={styles.categoryNav} aria-label="Breakfast and coffee categories">
+        <div className={styles.categoryNavInner}>
+          {BREAKFAST_CATEGORIES.map((cat) => (
+            <a
+              key={cat.id}
+              href={`#${cat.id}`}
+              className={`${styles.categoryTab} ${
+                activeCategory === cat.id ? styles.categoryTabActive : ""
+              }`}
+              onClick={(e) => {
+                e.preventDefault();
+                document.getElementById(cat.id)?.scrollIntoView({ behavior: "smooth" });
+              }}
+            >
+              {cat.name}
+            </a>
+          ))}
+        </div>
+      </nav>
 
       {/* ── Category Sections ─────────────────────────────── */}
       {BREAKFAST_CATEGORIES.map((cat) => (
