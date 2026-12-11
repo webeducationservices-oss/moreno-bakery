@@ -24,6 +24,14 @@ const MENU_SECTIONS = [
     count: BAKERY_CATEGORIES.reduce((sum, c) => sum + c.items.length, 0),
   },
   {
+    title: "Breakfast",
+    href: "/menu/breakfast",
+    image: "/images/food/moreno-bakery-breakfast-egg-sandwich.jpg",
+    description:
+      "Breakfast egg sandwiches, breakfast bowls, tostadas, empanadas, and fresh pastries — served until we sell out.",
+    count: BREAKFAST_CATEGORIES.reduce((sum, c) => sum + c.items.length, 0),
+  },
+  {
     title: "Food & Kitchen",
     href: "/menu/food",
     image: "/images/food/moreno-bakery-cuban-sandwich.jpg",
