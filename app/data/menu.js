@@ -148,7 +148,7 @@ export const BAKERY_CATEGORIES = [
       { name: "Bacardi Rum Cupcake", price: "$6.50", description: "Vanilla or chocolate cupcake sprayed with Bacardi syrup, filled with Bacardi custard, and decorated with Bacardi buttercream.", tag: "Seasonal", image: "/images/food/moreno-bakery-bacardi-rum-cupcake.jpg" },
       { name: "Grab-n-Go Platter", price: "$39.00", description: "13 smaller personal-size assorted cupcakes — perfect for sharing or gifting.", image: "/images/food/moreno-bakery-grab-n-go-cupcake-platter.jpg" },
       { name: "Chocolate Bon Bon", description: "Chocolate cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake-prev-4o9aa9.jpg" },
-      { name: "Mocha Bon Bon", description: "Mocha cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake.jpg" },
+      { name: "Mocha Bon Bon", description: "Mocha cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake-prev-h96te1.jpg" },
       { name: "Almond Joy Bon Bon", description: "Almond Joy cupcake treat.", image: "/images/food/moreno-bakery-chocolate-mousse-cupcake.jpg" },
     ],
   },
