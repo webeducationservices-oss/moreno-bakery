@@ -429,7 +429,7 @@ function WeddingCakeForm({ onSubmit, sending, onStepChange }) {
             <label className="form-label">Optional Add-Ons (additional cost)</label>
             <ul style={{ listStyle: "none", padding: 0, margin: 0, fontSize: "0.9rem", color: "#6a6560", lineHeight: 1.8 }}>
               <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Edible Image</span><strong>$10 per image</strong></li>
-              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Paint</span><strong>$25 &amp; up per tier</strong></li>
+              <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Quilt or Paint</span><strong>$25 &amp; up per tier</strong></li>
               <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Pearls</span><strong>$5 per tier</strong></li>
               <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Ribbon or Bling</span><strong>$5 per tier</strong></li>
               <li style={{ display: "flex", justifyContent: "space-between", gap: "var(--space-md)" }}><span>Dress Bow</span><strong>$10</strong></li>
