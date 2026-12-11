@@ -234,6 +234,7 @@ export const BAKERY_CATEGORIES = [
       { name: "Iced Specialty Shaped Cookies", price: "$3.50", description: "Fun-shaped sugar cookies with colorful royal icing.", image: "/images/food/moreno-bakery-iced-specialty-shaped-cookies.jpg" },
       { name: "Custom Iced Cookies", price: "$4.25 and up", description: "Decorated to your theme and occasion.", image: "/images/food/moreno-bakery-custom-iced-cookies.jpg" },
       { name: "Chocolate Chip Sandwich Cookie", price: "$2.00", description: "Two chocolate chip cookies sandwiched with buttercream filling.", image: "/images/food/moreno-bakery-chocolate-chip-sandwich-cookies.jpg" },
+      { name: "Raspberry Sandwich Cookie", price: "$1.50", description: "Two buttery cookies sandwiched with raspberry filling.", image: "/images/food/moreno-bakery-pignoli-cookie.jpg" },
       { name: "Brownie Whoopie Pies", price: "$6.00", description: "Two fudgy brownie rounds with a creamy filling.", image: "/images/food/moreno-bakery-brownie-whoopie-pie.jpg" },
       { name: "Pumpkin Whoopie Pies", price: "$5.00", description: "Spiced pumpkin cake rounds with cream cheese filling.", tag: "Seasonal", image: "/images/food/moreno-bakery-pumpkin-whoopie-pie.jpg" },
       { name: "Chocolate Chip Cookie Cake (12\")", price: "$45.00", description: "Special order only. Giant cookie cake — great for parties and celebrations.", image: "/images/food/moreno-bakery-cookie-cake.jpg" },
