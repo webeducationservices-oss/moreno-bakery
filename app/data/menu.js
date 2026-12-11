@@ -403,14 +403,14 @@ export const FOOD_CATEGORIES = [
         items: [
           { name: "Arroz con Pollo", price: "$16.00", description: "A traditional Tampa favorite. Served with choice of two sides.", image: "/images/food/moreno-bakery-arroz-con-pollo.jpg" },
           { name: "Fried Rice", price: "$16.00", description: "Jasmine rice with pork, ham, chicken, eggs, bean sprouts, soy sauce and spices. Served with choice of two sides.", image: "/images/food/moreno-bakery-fried-rice.jpg" },
-          { name: "Chicken Marsala", price: "$16.00", description: "Chicken breast in a marsala wine sauce with mushrooms, onions, garlic, and cream. Served with choice of two sides.", image: "/images/food/moreno-bakery-chicken-marsala-combo.jpg" },
-          { name: "Mojo Chicken", price: "$16.00", description: "Boneless chicken thighs smothered in mojo, cooked with onions, garlic, and cumin. Served with choice of two sides.", image: "/images/food/moreno-bakery-mojo-chicken-combo.jpg" },
-          { name: "Fricase de Pollo", price: "$16.00", description: "Boneless chicken thighs in a rich tomato wine sauce with onions, peppers, and garlic. Served with choice of two sides.", image: "/images/food/moreno-bakery-fricase-de-pollo.jpg" },
         ],
       },
       {
         name: "$17 Combos",
         items: [
+          { name: "Chicken Marsala", price: "$17.00", description: "Chicken breast in a marsala wine sauce with mushrooms, onions, garlic, and cream. Served with choice of two sides.", image: "/images/food/moreno-bakery-chicken-marsala-combo.jpg" },
+          { name: "Mojo Chicken", price: "$17.00", description: "Boneless chicken thighs smothered in mojo, cooked with onions, garlic, and cumin. Served with choice of two sides.", image: "/images/food/moreno-bakery-mojo-chicken-combo.jpg" },
+          { name: "Fricase de Pollo", price: "$17.00", description: "Boneless chicken thighs in a rich tomato wine sauce with onions, peppers, and garlic. Served with choice of two sides.", image: "/images/food/moreno-bakery-fricase-de-pollo.jpg" },
           { name: "Fried Fish", price: "$17.00", description: "Swai fish fried in corn meal, flour and Louisiana seasoning. Served with choice of two sides.", image: "/images/food/moreno-bakery-fried-fish-combo.jpg" },
         ],
       },
