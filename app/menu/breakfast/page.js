@@ -88,7 +88,7 @@ export default function BreakfastMenuPage() {
                     />
                   ) : (
                     <div className={styles.itemListPlaceholder} aria-hidden="true">
-                      🍳
+                      {cat.id === "coffee" ? "☕" : "🍳"}
                     </div>
                   )}
                   <div className={styles.itemListBody}>
