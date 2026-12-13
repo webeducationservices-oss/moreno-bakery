@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { BAKERY_CATEGORIES } from "../data/menu";
 import styles from "./page.module.css";
+import { sendForm, SEND_FAILED_MESSAGE } from "../lib/sendForm";
 
 const PIE_FLAVORS = (BAKERY_CATEGORIES.find((c) => c.id === "pies")?.items || []).map((p) => p.name).filter((name) => name !== "Dutch Apple Pie");
 const PIE_SIZES = ['3"', '5"', '9"'];
@@ -90,11 +91,7 @@ export default function OrderAPiePage() {
       `Notes: ${data.notes || "None"}`,
     ].join("\n");
 
-    try {
-      await fetch("https://myaieditor.com/api/form-notify", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
+    const ok = await sendForm({
           site_slug: "moreno-bakery",
           form_type: "pie-order",
           name: data.name,
@@ -103,12 +100,12 @@ export default function OrderAPiePage() {
           inquiry_type: "Pie Order",
           message,
           _honey: data._honey,
-        }),
-      });
-    } catch {
-      /* silent */
-    }
+        });
     setSending(false);
+    if (!ok) {
+      alert(SEND_FAILED_MESSAGE);
+      return;
+    }
     setSubmitted(true);
     if (typeof window !== "undefined") window.scrollTo({ top: 0, behavior: "smooth" });
   }

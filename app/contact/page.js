@@ -5,6 +5,7 @@ import { useSearchParams } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import styles from "./page.module.css";
+import { sendForm, SEND_FAILED_MESSAGE } from "../lib/sendForm";
 
 const INQUIRY_TYPES = ["General", "Catering", "Wedding Cake", "Cake Order"];
 
@@ -1099,31 +1100,23 @@ function ContactPageInner() {
       message: form.message.value,
       _honey: form._honey.value,
     };
-    try {
-      await fetch("https://myaieditor.com/api/form-notify", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData),
-      });
-    } catch {
-      /* silent */
-    }
+    const ok = await sendForm(formData);
     setSending(false);
+    if (!ok) {
+      alert(SEND_FAILED_MESSAGE);
+      return;
+    }
     setSubmitted(true);
   }
 
   async function handleWeddingSubmit(formData) {
     setSending(true);
-    try {
-      await fetch("https://myaieditor.com/api/form-notify", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData),
-      });
-    } catch {
-      /* silent */
-    }
+    const ok = await sendForm(formData);
     setSending(false);
+    if (!ok) {
+      alert(SEND_FAILED_MESSAGE);
+      return;
+    }
     setSubmitted(true);
   }
 
