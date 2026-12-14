@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import styles from "./planner.module.css";
+import { sendForm, SEND_FAILED_MESSAGE } from "../lib/sendForm";
 
 const EVENT_TYPES = [
   { id: "office", label: "Office / Corporate", emoji: "💼" },
@@ -362,16 +363,12 @@ export default function CateringPlanner() {
       _honey: "",
     };
 
-    try {
-      await fetch("https://myaieditor.com/api/form-notify", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
-      });
-    } catch {
-      /* silent */
-    }
+    const ok = await sendForm(payload);
     setSending(false);
+    if (!ok) {
+      alert(SEND_FAILED_MESSAGE);
+      return;
+    }
     setSent(true);
   }
 

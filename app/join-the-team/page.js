@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import styles from "./page.module.css";
+import { sendForm, SEND_FAILED_MESSAGE } from "../lib/sendForm";
 
 const ROLE_AREAS = [
   {
@@ -56,16 +57,12 @@ export default function JoinTheTeamPage() {
       message: form.message.value,
       _honey: form._honey.value,
     };
-    try {
-      await fetch("https://myaieditor.com/api/form-notify", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(data),
-      });
-    } catch {
-      /* silent */
-    }
+    const ok = await sendForm(data);
     setSending(false);
+    if (!ok) {
+      alert(SEND_FAILED_MESSAGE);
+      return;
+    }
     setSubmitted(true);
   }
 
