@@ -1,10 +1,6 @@
-"use client";
-
-import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import styles from "./page.module.css";
-import { sendForm, SEND_FAILED_MESSAGE } from "../lib/sendForm";
 
 const ROLE_AREAS = [
   {
@@ -40,32 +36,6 @@ const TRAITS = [
 ];
 
 export default function JoinTheTeamPage() {
-  const [submitted, setSubmitted] = useState(false);
-  const [sending, setSending] = useState(false);
-
-  async function handleSubmit(e) {
-    e.preventDefault();
-    setSending(true);
-    const form = e.target;
-    const data = {
-      site_slug: "moreno-bakery",
-      form_type: "job-application",
-      name: form.name.value,
-      email: form.email.value,
-      phone: form.phone.value,
-      interest: form.interest.value,
-      message: form.message.value,
-      _honey: form._honey.value,
-    };
-    const ok = await sendForm(data);
-    setSending(false);
-    if (!ok) {
-      alert(SEND_FAILED_MESSAGE);
-      return;
-    }
-    setSubmitted(true);
-  }
-
   return (
     <>
       {/* ── Hero ──────────────────────────────────────────── */}
@@ -81,9 +51,9 @@ export default function JoinTheTeamPage() {
             trust — we want to hear from you.
           </p>
           <div className={styles.heroCtas}>
-            <a href="#apply" className="btn btn-white btn-lg">
+            <Link href="/join-the-team/apply" className="btn btn-white btn-lg">
               Fill Out an Application
-            </a>
+            </Link>
             <Link href="/contact" className="btn btn-secondary btn-lg" style={{ borderColor: "#fff", color: "#fff" }}>
               Contact Moreno Bakery
             </Link>
@@ -191,54 +161,12 @@ export default function JoinTheTeamPage() {
           <div className={styles.formWrap}>
             <h2>Apply Today</h2>
             <p className="text-muted" style={{ marginBottom: "var(--space-xl)" }}>
-              Share a little about yourself and what type of work you are
-              interested in. We will be in touch.
+              Our application takes you through a few short questions, one card
+              at a time. You can fill it out on your phone or computer.
             </p>
-
-            {!submitted ? (
-              <form onSubmit={handleSubmit}>
-                <input type="text" name="_honey" style={{ display: "none" }} tabIndex={-1} autoComplete="off" />
-                <div className={styles.formRow}>
-                  <div className="form-group">
-                    <label htmlFor="name" className="form-label">Full Name</label>
-                    <input type="text" id="name" name="name" className="form-input" required />
-                  </div>
-                  <div className="form-group">
-                    <label htmlFor="phone" className="form-label">Phone</label>
-                    <input type="tel" id="phone" name="phone" className="form-input" />
-                  </div>
-                </div>
-                <div className="form-group">
-                  <label htmlFor="email" className="form-label">Email</label>
-                  <input type="email" id="email" name="email" className="form-input" required />
-                </div>
-                <div className="form-group">
-                  <label htmlFor="interest" className="form-label">Area of Interest</label>
-                  <select id="interest" name="interest" className="form-input">
-                    <option value="General">Open to any role</option>
-                    <option value="Front Counter">Front Counter & Customer Service</option>
-                    <option value="Bakery & Kitchen">Bakery & Kitchen Production</option>
-                    <option value="Support">Cleaning, Stocking & Support</option>
-                  </select>
-                </div>
-                <div className="form-group">
-                  <label htmlFor="message" className="form-label">Tell us about yourself and your experience</label>
-                  <textarea id="message" name="message" className="form-input form-textarea" rows={5} required />
-                </div>
-                <button type="submit" className="btn btn-primary btn-lg" style={{ width: "100%" }} disabled={sending}>
-                  {sending ? "Sending..." : "Submit Application"}
-                </button>
-              </form>
-            ) : (
-              <div className={styles.successMessage}>
-                <h3>Thank You!</h3>
-                <p>
-                  Your application has been submitted. Moreno Bakery will review
-                  it and be in touch. For faster service, call{" "}
-                  <a href="tel:8136890320">813.689.0320</a>.
-                </p>
-              </div>
-            )}
+            <Link href="/join-the-team/apply" className="btn btn-primary btn-lg">
+              Start Your Application
+            </Link>
           </div>
         </div>
       </section>

@@ -193,31 +193,6 @@
   text-align: center;
 }
 
-.formWrap form {
-  text-align: left;
-}
-
-.formRow {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: var(--space-md);
-}
-
-.successMessage {
-  text-align: center;
-  padding: var(--space-3xl) var(--space-xl);
-}
-
-.successMessage h3 {
-  color: var(--color-primary);
-  margin-bottom: var(--space-md);
-}
-
-.successMessage a {
-  color: var(--color-primary);
-  font-weight: 600;
-}
-
 /* ── FAQ ──────────────────────────────────────────────── */
 .faqList {
   max-width: 780px;
@@ -263,7 +238,6 @@
   .roleGrid { grid-template-columns: 1fr; }
   .splitContent { grid-template-columns: 1fr; gap: var(--space-xl); }
   .traitList { grid-template-columns: 1fr; }
-  .formRow { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 480px) {
