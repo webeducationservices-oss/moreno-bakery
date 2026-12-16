@@ -359,7 +359,7 @@ export const BREAKFAST_CATEGORIES = [
       { name: "Cortadito", price: "$3.75", description: "One shot of espresso and milk *Mini version of a cafe con leche*" },
       { name: "Colada", price: "$6.00", description: "Double shot of espresso" },
       { name: "Iced Americano", price: "$6.50", description: "Iced american style black coffee with espresso." },
-      { name: "Cafe con leche", price: "Sm.$4.50 Lg.$4.75", description: "12 oz. or 16 oz. cafe con leche – Espresso with milk" },
+      { name: "Cafe con leche", price: "12oz $4.25 / 16oz $4.75", description: "12 oz. or 16 oz. cafe con leche – Espresso with milk" },
       { name: "Iced Cafe con leche", price: "$6.50", description: "20 oz. or 32 oz. cafe con leche – Iced espresso with milk" },
     ],
   },
