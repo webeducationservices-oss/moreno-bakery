@@ -361,6 +361,9 @@ export const BREAKFAST_CATEGORIES = [
       { name: "Iced Americano", price: "$6.50", description: "Iced american style black coffee with espresso." },
       { name: "Cafe con leche", price: "12oz $4.25 / 16oz $4.75", description: "12 oz. or 16 oz. cafe con leche – Espresso with milk" },
       { name: "Iced Cafe con leche", price: "$6.50", description: "20 oz. or 32 oz. cafe con leche – Iced espresso with milk" },
+      { name: "Iced Coffee", price: "20oz $4.95 / 32oz $6.00", description: "Iced coffee." },
+      { name: "Fountain Drink", price: "20oz $2.50 / 32oz $3.50", description: "Fountain drinks." },
+      { name: "Flavors", price: "$0.50", description: "Add Dulce de leche, Mocha, or Vanilla. Ask about seasonal options." },
     ],
   },
 ];
