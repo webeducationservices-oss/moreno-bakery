@@ -193,7 +193,7 @@ export const BAKERY_CATEGORIES = [
     description: "Handmade pies 5\" available in-store daily. 3\" and 9\" pies are by special order only. To place an order for 3\" or 9\" pies, please visit the \"Order a Pie\" section in the menu or call the store at 813-689-0320.",
     image: "/images/food/moreno-bakery-5in-key-lime-pie.jpg",
     items: [
-      { name: "Apple Pie", price: "5\" $6.00 / 9\" $16.00", description: "Choice of Dutch, Iced, Plain, or Lattice topping (+$5).", image: "/images/food/moreno-bakery-moms-apple-square.jpg" },
+      { name: "Apple Pie", price: "Sq. 9\" $16.00", description: "Choice of Dutch, Iced, Plain, or Lattice topping (+$5).", image: "/images/food/moreno-bakery-moms-apple-square.jpg" },
       { name: "Banana Cream Pie", price: "5\" $6.00 / 9\" $16.00", description: "Creamy banana custard with fresh banana slices in a flaky crust.", image: "/images/food/moreno-bakery-5in-banana-cream-pie.jpg" },
       { name: "Blueberry Pie", price: "5\" $6.00 / 9\" $16.00", description: "Fresh blueberry filling with choice of topping. Not regularly made in store for daily sale — special order only.", image: "/images/food/moreno-bakery-blueberry-pie.jpg" },
       { name: "Cherry Pie", price: "5\" $6.00 / 9\" $16.00", description: "Sweet cherry filling with choice of topping. Not regularly made in store for daily sale — special order only.", image: "/images/food/moreno-bakery-cherry-pie.jpg" },
