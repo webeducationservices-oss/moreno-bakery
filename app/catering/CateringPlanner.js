@@ -110,19 +110,19 @@ function buildSuggestions(data) {
     },
     mixed: {
       value: [
-        { item: "Cuban Sandwich Tray (12-16)", price: 76, per: 16 },
+        { item: "Cuban Sandwich Tray (12-16)", price: 90, per: 16 },
         { item: "Garden Salad (15-30)", price: 30, per: 30 },
       ],
       balanced: [
         { item: "Chicken Marsala (5 lbs)", price: 60, per: 20 },
-        { item: "Cuban Sandwich Tray (12-16)", price: 76, per: 16 },
+        { item: "Cuban Sandwich Tray (12-16)", price: 90, per: 16 },
         { item: "Yellow Rice (5 lbs)", price: 35, per: 20 },
         { item: "Moreno 2008 Salad (15-30)", price: 40, per: 30 },
       ],
       premium: [
         { item: "Roast Pork (5 lbs)", price: 50, per: 20 },
         { item: "Chicken Marsala (5 lbs)", price: 60, per: 20 },
-        { item: "Cuban Sandwich Tray (12-16)", price: 76, per: 16 },
+        { item: "Cuban Sandwich Tray (12-16)", price: 90, per: 16 },
         { item: "Smoked Gouda Mac 'n Cheese (5 lbs)", price: 40, per: 20 },
         { item: "Rachel's Chopped Salad (15-30)", price: 55, per: 30 },
         { item: "Tostones (40 pcs)", price: 32, per: 40 },
@@ -130,18 +130,18 @@ function buildSuggestions(data) {
     },
     sandwiches: {
       value: [
-        { item: "Cuban Sandwich Tray (12-16)", price: 76, per: 16 },
+        { item: "Cuban Sandwich Tray (12-16)", price: 90, per: 16 },
         { item: "Garden Salad (8-15)", price: 18, per: 15 },
       ],
       balanced: [
-        { item: "Cuban Sandwich Tray (12-16)", price: 76, per: 16 },
-        { item: "Ropa Vieja Sandwich Tray (12-16)", price: 92, per: 16 },
+        { item: "Cuban Sandwich Tray (12-16)", price: 90, per: 16 },
+        { item: "Ropa Vieja Sandwich Tray (12-16)", price: 100, per: 16 },
         { item: "Greek Salad (15-30)", price: 40, per: 30 },
         { item: "Potato Salad (per lb)", price: 8, per: 5 },
       ],
       premium: [
-        { item: "Cuban Sandwich Tray (40-50)", price: 225, per: 50 },
-        { item: "Ropa Vieja Sandwich Tray (12-16)", price: 92, per: 16 },
+        { item: "Cuban Sandwich Tray (40-50)", price: 270, per: 50 },
+        { item: "Ropa Vieja Sandwich Tray (12-16)", price: 100, per: 16 },
         { item: "Rachel's Chopped Salad (30-50)", price: 75, per: 50 },
         { item: "Chicken Salad (per lb)", price: 9, per: 5 },
       ],
@@ -152,13 +152,13 @@ function buildSuggestions(data) {
         { item: "Mini Meatball Platter (50 pcs)", price: 40, per: 50 },
       ],
       balanced: [
-        { item: "Mini Empanadas (30 pcs)", price: 105, per: 30 },
+        { item: "Mini Empanadas (30 pcs)", price: 110, per: 30 },
         { item: "Mini Meatball Platter (50 pcs)", price: 40, per: 50 },
         { item: "Mini Stuffed Potato Platter (50 pcs)", price: 30, per: 50 },
         { item: "Scachatta Half Tray (12-16)", price: 22, per: 16 },
       ],
       premium: [
-        { item: "Mini Empanadas (100 pcs)", price: 350, per: 100 },
+        { item: "Mini Empanadas (100 pcs)", price: 365, per: 100 },
         { item: "Deviled Crabs (30 pcs)", price: 120, per: 30 },
         { item: "Mini Meatball Platter (150 pcs)", price: 115, per: 150 },
         { item: "Mini Stuffed Potato Platter (100 pcs)", price: 60, per: 100 },
@@ -166,17 +166,17 @@ function buildSuggestions(data) {
     },
     breakfast: {
       value: [
-        { item: "Turnover Tray (32 pcs)", price: 44, per: 32 },
+        { item: "Turnover Tray (32 pcs)", price: 48, per: 32 },
         { item: "Guava & Cheese Stuffed Bread", price: 15, per: 8 },
       ],
       balanced: [
         { item: "Danish Tray (35 pcs)", price: 60, per: 35 },
-        { item: "Turnover Tray (32 pcs)", price: 44, per: 32 },
+        { item: "Turnover Tray (32 pcs)", price: 48, per: 32 },
         { item: "Cinnamon Sticks", price: 12, per: 10 },
       ],
       premium: [
         { item: "Danish Tray (35 pcs)", price: 60, per: 35 },
-        { item: "Turnover Tray (32 pcs)", price: 44, per: 32 },
+        { item: "Turnover Tray (32 pcs)", price: 48, per: 32 },
         { item: "Almond Delight Tray (30 pcs)", price: 55, per: 30 },
         { item: "Pan de Bono", price: 18, per: 12 },
       ],
@@ -188,18 +188,18 @@ function buildSuggestions(data) {
       { item: "Jumbo Cookie Tray (24 cookies)", price: 72, per: 24 },
     ],
     pastries: [
-      { item: "Brownie Buffet Tray (36 pcs)", price: 50, per: 36 },
+      { item: "Brownie Buffet Tray (36 pcs)", price: 65, per: 36 },
       { item: "Rugelach Tray (4 lbs)", price: 52, per: 30 },
     ],
     cake: [
-      { item: "1/2 Sheet Cake (serves 60-85)", price: 95, per: 85 },
+      { item: "1/2 Sheet Cake (serves 60-85)", price: 105, per: 85 },
     ],
     cupcakes: [
       { item: "Assorted Cupcakes", price: 4.5, per: 1 },
     ],
     mixed_dessert: [
       { item: "Jumbo Cookie Tray (24 cookies)", price: 72, per: 24 },
-      { item: "Brownie Buffet Tray (36 pcs)", price: 50, per: 36 },
+      { item: "Brownie Buffet Tray (36 pcs)", price: 65, per: 36 },
     ],
     none: [],
   };

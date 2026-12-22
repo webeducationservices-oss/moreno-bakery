@@ -12,7 +12,7 @@ export const CATERING_CATEGORIES = [
     items: [
       { name: "Chicken or Beef Lasagna", price: "Serves 6–12 | $54.00", description: "Classic baked lasagna with your choice of meat sauce or chicken spinach.", image: "/images/food/moreno-bakery-lasagna-with-meat-sauce.jpg" },
       { name: "Roast Pork", price: "3 lbs $30 / 5 lbs $50", description: "Smothered in mojo then cooked with onions, garlic, and cumin. Serves 8–20.", image: "/images/food/moreno-bakery-roast-pork-combo.jpg" },
-      { name: "Chicken Marsala", price: "3 lbs $36 / 5 lbs $60", description: "Chicken breast in a marsala wine sauce with mushrooms, onions, garlic, and cream. Serves 8–20.", image: "/images/food/moreno-bakery-chicken-marsala-combo.jpg" },
+      { name: "Chicken Marsala / Mojo Baked Chicken / Fricase de Pollo", price: "3 lbs $36 / 5 lbs $60", description: "Your choice of chicken entrée. Serves 8–20.", image: "/images/food/moreno-bakery-chicken-marsala-combo.jpg" },
       { name: "Rabo / Oxtail", price: "3 lbs $45 / 5 lbs $75", description: "Oxtail cooked with tomato paste, wine, olives, onion, peppers, garlic, and cumin. Serves 4–10.", image: "/images/food/moreno-bakery-oxtail.jpg" },
       { name: "Carne con Papas (Beef Stew)", price: "3 lbs $45 / 5 lbs $75", description: "Beef in a sauce of tomato paste, wine, and beef stock with potatoes. Serves 8–20.", image: "/images/food/moreno-bakery-beef-stew-combo.jpg" },
       { name: "Picadillo", price: "3 lbs $45 / 5 lbs $75", description: "Ground beef in tomato sauce with onions, garlic, peppers, olives, raisins, and capers. Serves 8–20.", image: "/images/food/moreno-bakery-picadillo-combo.jpg" },
@@ -30,7 +30,7 @@ export const CATERING_CATEGORIES = [
       { name: "Scachatta", price: "Half (serves 12–16) | $22.00", description: "Tampa-style pizza squares.", image: "/images/food/moreno-bakery-catering-scachatta.jpg" },
       { name: "Deviled Crabs", price: "30 pcs $120 / 100 pcs $400", description: "Classic Tampa-style deviled crab croquettes.", image: "/images/food/moreno-bakery-catering-deviled-crabs.jpg" },
       { name: "Mini Meatball Platter", price: "50 pcs $40 / 150 pcs $115", description: "Mini meatballs served with marinara sauce.", image: "/images/food/moreno-bakery-catering-mini-meatball-platter.jpg" },
-      { name: "Mini Meat Pies / Empanadas", price: "30 pcs $105 / 100 pcs $350", description: "Choose from meat pies, chicken empanadas, or spinach empanadas.", image: "/images/food/moreno-bakery-chicken-empanadas.jpg" },
+      { name: "Mini Meat Pies / Empanadas", price: "30 pcs $110 / 100 pcs $365", description: "Choose from meat pies, chicken empanadas, or spinach empanadas.", image: "/images/food/moreno-bakery-chicken-empanadas.jpg" },
       { name: "Mini Stuffed Potato Platter", price: "50 pcs $30 / 100 pcs $60", description: "Bite-sized stuffed potatoes.", image: "/images/food/moreno-bakery-stuffed-potatoes.jpg" },
     ],
   },
@@ -40,8 +40,8 @@ export const CATERING_CATEGORIES = [
     description: "Pressed sandwich platters on fresh Tampa Cuban bread — perfect for meetings and events.",
     image: "/images/food/moreno-bakery-cuban-sandwich.jpg",
     items: [
-      { name: "Cuban / Media Noche / Turkey / Ham & Cheese", price: "Serves 12–16 $76 / Serves 40–50 $225", description: "Classic pressed sandwiches on Tampa Cuban bread.", image: "/images/food/moreno-bakery-cuban-sandwich.jpg" },
-      { name: "Ropa Vieja / Pastrami / Chicken Salad & Cheese", price: "Serves 12–16 $92 / Serves 40–50 $275", description: "Premium sandwich selections.", image: "/images/food/moreno-bakery-pastrami-sandwich.jpg" },
+      { name: "Cuban / Media Noche / Turkey / Ham / Roast Beef & Cheese", price: "Serves 12–16 $90 / Serves 40–50 $270", description: "Classic pressed sandwiches on Tampa Cuban bread.", image: "/images/food/moreno-bakery-cuban-sandwich.jpg" },
+      { name: "Ropa Vieja / Pastrami / Chicken Salad & Cheese", price: "Serves 12–16 $100 / Serves 40–50 $300", description: "Premium sandwich selections.", image: "/images/food/moreno-bakery-pastrami-sandwich.jpg" },
     ],
   },
   {
@@ -74,6 +74,16 @@ export const CATERING_CATEGORIES = [
     ],
   },
   {
+    id: "catering-soups",
+    name: "Soups",
+    description: "Homemade soups in catering sizes, from black beans and caldo gallego to seafood chowder and gumbo.",
+    image: "/images/food/moreno-bakery-black-beans.jpg",
+    items: [
+      { name: "Black Bean / Broccoli Cheese / Caldo Gallego / Garbanzo Bean / Loaded Potato / New Orleans Style Red Bean / Split Pea", price: "3 lbs $21 / 5 lbs $35", description: "Your choice of soup. Serves 8–20.", image: "/images/food/moreno-bakery-black-beans.jpg" },
+      { name: "Cuban Stew \"Ajiaco\" / Seafood Chowder / Seafood Gumbo", price: "3 lbs $24 / 5 lbs $40", description: "Your choice of soup. Serves 8–20.", image: "/images/food/moreno-bakery-seafood-chowder.jpg" },
+    ],
+  },
+  {
     id: "cookie-trays",
     name: "Cookie Trays",
     description: "Assorted cookie platters for parties — jumbo, butter, and Italian cookie selections.",
@@ -91,18 +101,19 @@ export const CATERING_CATEGORIES = [
     image: "/images/food/moreno-bakery-rugelach.jpg",
     items: [
       { name: "Rugelach Tray", price: "4 lbs $52", description: "Selection includes Chocolate, Raspberry, Apricot, and Cinnamon Raisin Walnut Rugelach.", image: "/images/food/moreno-bakery-rugelach.jpg" },
-      { name: "Brownie Buffet Tray", price: "36 pieces $50", description: "Miniature versions of Fudgy Brownies with Icing, Cheesecake Brownies, and Peanut Butter Brownies.", image: "/images/food/moreno-bakery-fudgy-brownies-with-icing.jpg" },
+      { name: "Brownie Buffet Tray", price: "36 pieces $65", description: "Miniature versions of Fudgy Brownies with Icing, Cheesecake Brownies, and Peanut Butter Brownies.", image: "/images/food/moreno-bakery-fudgy-brownies-with-icing.jpg" },
       { name: "Almond Delight Tray", price: "30 pieces $55", description: "Miniature Almond Horns, Chocolate-dipped Almond Horns, Raspberry and Apricot Almond Sticks.", image: "/images/food/moreno-bakery-almond-horns.jpg" },
-      { name: "Turnover Tray", price: "32 pieces $44", description: "Miniature Guava, Cheese, and Guava & Cheese Turnovers.", image: "/images/food/moreno-bakery-turnovers.jpg" },
+      { name: "Turnover Tray", price: "32 pieces $48", description: "Miniature Guava, Cheese, and Guava & Cheese Turnovers.", image: "/images/food/moreno-bakery-turnovers.jpg" },
       { name: "Danish Tray", price: "35 pieces $60", description: "Assorted miniature Cherry, Blueberry, Apple, Pineapple, and Cheese Danishes, topped with Almonds.", image: "/images/food/moreno-bakery-danish-pastry.jpg" },
     ],
   },
   {
     id: "catering-cakes",
     name: "Custom Cakes",
-    description: "Mix and match from 10+ cake flavors, 18 fillings, and 13 icings. Starting at $50.",
+    description: "Mix and match from 10+ cake flavors, 18 fillings, and 13 icings. Starting at $40.",
     image: "/images/food/moreno-bakery-8in-round-cake.jpg",
     items: [
+      { name: "Heart Shaped Cake", price: "Starting at $40", description: "Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-heart-shaped-vanilla-cake.jpg" },
       { name: "8\" Round Cake", price: "Starting at $50", description: "Serves up to 14. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-8in-round-cake.jpg" },
       { name: "1/4 Sheet Cake", price: "Starting at $65", description: "Serves 25–30. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-quarter-sheet-cake.jpg" },
       { name: "1/2 Sheet Cake", price: "Starting at $105", description: "Serves 60–85. Choose your cake flavor, filling, and icing.", image: "/images/food/moreno-bakery-half-sheet-cake.jpg" },
@@ -393,6 +404,12 @@ export const FOOD_CATEGORIES = [
         ],
       },
       {
+        name: "Create Your Own",
+        items: [
+          { name: "Create Your Own Sandwich", price: "$10.50", description: "Turkey, ham or both on Cuban or media noche bread with your choice of cheese, condiments and toppings.", priceNote: "With bacon $12.50 / with salami $13.50", image: "/images/food/moreno-bakery-cuban-sandwich.jpg" },
+        ],
+      },
+      {
         name: "Breakfast Sandwiches",
         items: [
           { name: "Breakfast Egg Sandwich", size: '9"', price: "$10.50", description: "Cuban bread with scrambled eggs and your choice of bacon, ham or sausage with cheese.", image: "/images/food/moreno-bakery-breakfast-egg-sandwich.jpg" },
@@ -410,15 +427,10 @@ export const FOOD_CATEGORIES = [
     image: "/images/food/moreno-bakery-chicken-marsala-combo.jpg",
     subcategories: [
       {
-        name: "$15 Combos",
-        items: [
-          { name: "Arroz con Gandules", price: "$15.00", description: "Pigeon peas with yellow rice, ham and pork. Served with choice of two sides.", image: "/images/food/moreno-bakery-arroz-con-gandules.jpg" },
-        ],
-      },
-      {
         name: "$16 Combos",
         items: [
           { name: "Arroz con Pollo", price: "$16.00", description: "A traditional Tampa favorite. Served with choice of two sides.", image: "/images/food/moreno-bakery-arroz-con-pollo.jpg" },
+          { name: "Arroz con Gandules", price: "$16.00", description: "Pigeon peas with yellow rice, ham and pork. Served with choice of two sides.", image: "/images/food/moreno-bakery-arroz-con-gandules.jpg" },
           { name: "Fried Rice", price: "$16.00", description: "Jasmine rice with pork, ham, chicken, eggs, bean sprouts, soy sauce and spices. Served with choice of two sides.", image: "/images/food/moreno-bakery-fried-rice.jpg" },
           { name: "Chicken Tenders", price: "$16.00", description: "Tender white meat, breaded and fried. Served with choice of two sides.", image: "/images/food/moreno-bakery-chicken-tenders.jpg" },
         ],
@@ -467,9 +479,10 @@ export const FOOD_CATEGORIES = [
       { name: "Tostones", price: "$4.00", description: "Crispy twice-fried green plantains.", tag: "Vegetarian", image: "/images/food/moreno-bakery-tostones.jpg" },
       { name: "Sweet Potatoes", price: "Sm. $4.00 / Med. $7.00 / Lg. $14.00", description: "Seasoned and roasted sweet potatoes.", tag: "Vegetarian", image: "/images/food/moreno-bakery-sweet-potatoes.jpg" },
       { name: "White Rice", price: "Sm. $4.00 / Med. $7.00 / Lg. $14.00", description: "Fluffy steamed white rice.", tag: "Vegetarian", image: "/images/food/moreno-bakery-white-rice.jpg" },
+      { name: "Morro Rice / Congris", price: "Sm. $4.00 / Med. $7.00 / Lg. $14.00", description: "A traditional Cuban rice with black beans, onions, garlic, laurel leaves, oregano and cumin.", image: "/images/food/moreno-bakery-congris-rice.jpg" },
       { name: "Yellow Rice", price: "Sm. $4.00 / Med. $7.00 / Lg. $14.00", description: "Saffron-seasoned yellow rice, a Cuban staple.", tag: "Vegetarian", image: "/images/food/moreno-bakery-yellow-rice.jpg" },
       { name: "French Fries", price: "$4.00", description: "Crispy golden French fries.", image: "/images/food/moreno-bakery-french-fries.jpg" },
-      { name: "Green Beans", price: "Sm. $4.00 / Med. $7.00 / Lg. $14.00", description: "Tender sautéed green beans.", tag: "Vegetarian", image: "/images/food/moreno-bakery-green-beans.jpg" },
+      { name: "Vegetable of the Day", price: "Sm. $4.00 / Med. $7.00 / Lg. $14.00", description: "Sautéed with onion, garlic, salt, pepper and oil.", tag: "Vegetarian", image: "/images/food/moreno-bakery-green-beans.jpg" },
     ],
   },
   {
@@ -501,7 +514,7 @@ export const FOOD_CATEGORIES = [
       { name: "Loaded Potato Soup", price: "Sm. $5.00 / Med. $8.00 / Lg. $16.00", description: "Potatoes with bacon, onions, sage, sharp cheddar, and cream.", image: "/images/food/moreno-bakery-loaded-potato-soup.jpg" },
       { name: "Broccoli Cheese Soup", price: "Sm. $5.00 / Med. $8.00 / Lg. $16.00", description: "Creamy broccoli soup with cheddar cheese.", tag: "Vegetarian", image: "/images/food/moreno-bakery-broccoli-cheese-soup.jpg" },
       { name: "Split Pea Soup (Chicharo)", price: "Sm. $5.00 / Med. $8.00 / Lg. $16.00", description: "Green peas and ham with onions, celery, carrots, garlic, and thyme.", image: "/images/food/moreno-bakery-split-pea-soup.jpg" },
-      { name: "Red Bean Soup", price: "Sm. $5.00 / Med. $8.00 / Lg. $16.00", description: "New Orleans-style red beans and sausages.", image: "/images/food/moreno-bakery-red-beans-and-rice.jpg" },
+      { name: "New Orleans Style Red Beans and Rice", price: "Sm. $5.00 / Med. $8.00 / Lg. $16.00", description: "Red beans and sausages with bay leaves, onions, peppers and garlic, poured over white rice.", image: "/images/food/moreno-bakery-red-beans-and-rice.jpg" },
     ],
   },
   {
@@ -517,7 +530,7 @@ export const FOOD_CATEGORIES = [
       { name: "Meat Pies", price: "$3.65", description: "Savory meat-filled pastry pies.", image: "/images/food/moreno-bakery-meat-pie.jpg" },
       { name: "Deviled Crabs", price: "$4.00", description: "Classic Tampa-style deviled crab croquettes.", image: "/images/food/moreno-bakery-deviled-crabs.jpg" },
       { name: "Ham Croquetas", price: "$1.50 per pc.", description: "Traditional Cuban ham croquettes.", image: "/images/food/moreno-bakery-ham-croquetas.jpg" },
-      { name: "Stuffed Potatoes", price: "Sm. $4.00 / Med. $7.00 / Lg. $14.00", description: "Potatoes stuffed with savory filling.", image: "/images/food/moreno-bakery-stuffed-potatoes.jpg" },
+      { name: "Stuffed Potatoes", price: "$4.00", description: "Potatoes stuffed with savory filling.", image: "/images/food/moreno-bakery-stuffed-potatoes.jpg" },
     ],
   },
 ];
